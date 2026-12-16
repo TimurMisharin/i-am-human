@@ -9,7 +9,17 @@
 > **Enne** · Uurime veel põhjust. Anname teile reedeks teada, millises seisus on meie töö.<br>
 > **Pärast** · Uurime veel põhjust. Anname teile reedeks teada, kuidas töö edeneb.
 
-## Paigaldamine GitHubist
+## ChatGPT ilma terminalita
+
+**[Laadi alla ChatGPT pistikprogrammi ZIP-fail](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip)**. Ava ChatGPT veebiversioonis **Plugins → Add ZIP file**, vali ZIP-fail seda lahti pakkimata ja alusta uut vestlust. Kui menüüs `@` on **I am human**, vali see. Fail sisaldab toimetamisoskust ja kõiki kuut keelejuhendit. Sellel koopial pole seansi alguse meeldetuletust ega automaatseid uuendusi.
+
+**Valik Add ZIP file puudub?** [Laadi alla projekti juhend](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt), lisa see ChatGPT projekti allikate hulka ja täienda jaotises **Project settings → Instructions** juhiseid järgmise lausega. Juhend kehtib ainult selles projektis. Pistikprogrammi pole vaja paigaldada.
+
+> Teksti kirjutades või toimetades kasuta faili i-am-human-project.txt ja vastava keele juhendit. Säilita mõte, faktid ja minu kirjutamisstiil.
+
+[Pistikprogrammi importimine](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Projekti seadistamine](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+## Kohalik Codex ja valikuline meeldetuletus
 
 Vaja on Giti ja Codexi käsurealiidese ajakohast versiooni, mis toetab käsku `codex plugin`. Käivita terminalis järgmised käsud.
 

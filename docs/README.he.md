@@ -11,7 +11,17 @@
 > **לפני** · אנחנו עדיין בודקים את הנושא. נמסור לכם עדכון לגבי התקדמות הבדיקה עד יום שישי.<br>
 > **אחרי** · אנחנו עדיין בודקים את הנושא. עד יום שישי נעדכן אתכם איך הבדיקה מתקדמת.
 
-## התקנה מ־GitHub
+## שימוש ב־ChatGPT בלי מסוף
+
+**[הורידו את קובץ ה־ZIP של התוסף ל־ChatGPT](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip)**. באתר ChatGPT פתחו את <span dir="ltr">**Plugins → Add ZIP file**</span>, בחרו בקובץ בלי לחלץ אותו ופתחו שיחה חדשה. אם **I am human** מופיע בתפריט `@`, בחרו בו. הקובץ כולל את מיומנות העריכה ואת כל ששת מדריכי השפה. העותק הזה לא כולל תזכורת בתחילת השיחה או עדכונים אוטומטיים.
+
+**אין אפשרות להוסיף ZIP?** [הורידו את המדריך לפרויקט](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt), הוסיפו אותו למקורות בפרויקט ChatGPT והוסיפו את השורה הבאה להנחיות תחת <span dir="ltr">**Project settings → Instructions**</span>. המדריך ישמש רק את הפרויקט הזה, בלי להתקין תוסף.
+
+> בכתיבה ובעריכה יש להיעזר בקובץ <span dir="ltr">i-am-human-project.txt</span> ובמדריך לשפה המתאימה. חשוב לשמור על המשמעות, על העובדות ועל הסגנון שלי.
+
+[ייבוא תוסף](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [הגדרת פרויקט](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+## התקנה מקומית ב־Codex עם תזכורת אופציונלית
 
 צריך להתקין את Git ולהשתמש בגרסה עדכנית של Codex CLI שתומכת ב־<span dir="ltr">`codex plugin`</span>. מריצים את הפקודות הבאות במסוף.
 

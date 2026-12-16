@@ -11,7 +11,17 @@
 > **قبل التحرير** · ما زلنا نبحث عن السبب. سنوافيكم بمستجدات البحث في موعد أقصاه يوم الجمعة.<br>
 > **بعد التحرير** · ما زلنا نبحث عن السبب. سنخبركم بما توصلنا إليه بحلول يوم الجمعة.
 
-## التثبيت من GitHub
+## استخدام ChatGPT دون الطرفية
+
+**[نزّل ملف ZIP لإضافة ChatGPT](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip)**. في موقع ChatGPT افتح <span dir="ltr">**Plugins → Add ZIP file**</span>، واختر الملف دون فك ضغطه، ثم ابدأ محادثة جديدة. اختر **I am human** من قائمة `@` إذا ظهر فيها. يتضمن الملف مهارة التحرير وأدلة اللغات الست. لا تتضمن هذه النسخة تذكيرًا في بداية الجلسة أو تحديثات تلقائية.
+
+**لم يظهر خيار إضافة ملف ZIP؟** [نزّل دليل المشروع](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt)، وأضفه إلى مصادر مشروعك في ChatGPT، ثم أضف السطر التالي إلى تعليمات المشروع ضمن <span dir="ltr">**Project settings → Instructions**</span>. يقتصر استخدام الدليل على هذا المشروع دون تثبيت إضافة.
+
+> عند الكتابة والتحرير، استخدم ملف <span dir="ltr">i-am-human-project.txt</span> ودليل اللغة المناسبة فيه. حافظ على المعنى والحقائق وأسلوبي في الكتابة.
+
+[استيراد الإضافة](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [إعداد المشروع](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+## التثبيت في Codex المحلي مع تذكير اختياري
 
 تحتاج إلى Git وإصدار حديث من Codex CLI يدعم <span dir="ltr">`codex plugin`</span>. نفّذ الأوامر الآتية في الطرفية.
 

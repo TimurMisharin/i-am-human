@@ -11,7 +11,17 @@ One shared [editorial skill](plugins/i-am-human/skills/draft-and-edit-prose/SKIL
 > **Before** · We’re still looking into it. We’ll provide you with an update by Friday.<br>
 > **After** · We’re still looking into it. We’ll update you by Friday.
 
-## Install from GitHub
+## ChatGPT without a terminal
+
+**[Download the ChatGPT plugin ZIP](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip)**. On ChatGPT web, open **Plugins → Add ZIP file**, select the ZIP without extracting it, then start a new chat. Choose **I am human** with `@` if available. This copy includes the editorial skill and all six guides. It has no startup hook or automatic updates.
+
+**No ZIP option?** [Download the project guide](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt), add it as a source in a ChatGPT project, then append this line in **Project settings → Instructions**. This gives that project a writing reference without installing a plugin.
+
+> For writing and editing tasks, use i-am-human-project.txt and its relevant language guide. Preserve my meaning, facts and voice.
+
+[Plugin import](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Project setup](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+## Local Codex with the optional reminder
 
 Use Git and a current Codex CLI with `codex plugin` support. Run these commands in your terminal.
 
