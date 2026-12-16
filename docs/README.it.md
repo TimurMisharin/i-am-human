@@ -13,6 +13,21 @@
 | --- | --- |
 | Con la presente le comunichiamo che la riunione del 12 giugno è stata annullata. | La riunione del 12 giugno è stata annullata. |
 
+## Installazione in Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Apri una nuova chat in Codex e prova questa richiesta.
+
+```text
+$i-am-human:draft-and-edit-prose Accorcia il messaggio mantenendo la data e il tono formale.
+Con la presente le comunichiamo che la riunione del 12 giugno è stata annullata.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Fai una prova
 
 Copia queste istruzioni in ChatGPT e incolla il tuo testo subito sotto. Puoi farlo anche senza il plugin.

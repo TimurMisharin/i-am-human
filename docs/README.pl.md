@@ -13,6 +13,21 @@
 | --- | --- |
 | Istnieje możliwość, że obie paczki wyślemy dopiero w piątek. | Być może obie paczki wyślemy dopiero w piątek. |
 
+## Instalacja w Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Otwórz nowy czat w Codex i wypróbuj to polecenie.
+
+```text
+$i-am-human:draft-and-edit-prose Skróć wiadomość. Zaznacz, że termin wysyłki jest niepewny.
+Istnieje możliwość, że obie paczki wyślemy dopiero w piątek.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Wypróbuj
 
 Wklej do ChatGPT poniższą prośbę, a pod nią swój tekst. Prośba działa też bez wtyczki.

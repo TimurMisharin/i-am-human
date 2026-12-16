@@ -13,6 +13,21 @@
 | --- | --- |
 | Käesolevaga teatame, et saime mõlemad pakid kätte 3. mail. | Saime mõlemad pakid kätte 3. mail. |
 
+## Paigaldamine Codex CLI-s
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Ava Codexis uus vestlus ja proovi seda palvet.
+
+```text
+$i-am-human:draft-and-edit-prose Tee teade lühemaks. Jäta kuupäev ja pakkide arv alles.
+Käesolevaga teatame, et saime mõlemad pakid kätte 3. mail.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Proovi järele
 
 Kleebi see palve ChatGPT-sse ja lisa selle alla oma tekst. Palve töötab ka ilma pistikprogrammita.

@@ -15,6 +15,29 @@
 | --- | --- |
 | من المحتمل أن نحتاج إلى يومين إضافيين لإتمام عملية مراجعة الطلب. | قد نحتاج إلى يومين إضافيين لننتهي من مراجعة الطلب. |
 
+## التثبيت في Codex CLI
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+</div>
+
+افتح محادثة جديدة في Codex وجرّب هذا الطلب.
+
+<div dir="ltr">
+
+```text
+$i-am-human:draft-and-edit-prose اختصر النص مع الحفاظ على صيغة الاحتمال.
+من المحتمل أن نحتاج إلى يومين إضافيين لإتمام عملية مراجعة الطلب.
+```
+
+</div>
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ جرّب بنفسك
 
 انسخ الطلب التالي إلى ChatGPT وألصق نصّك تحته. يمكنك تجربته حتى من دون الإضافة.

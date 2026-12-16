@@ -1,4 +1,6 @@
-![I am human — a fingerprint forms a face around a red pen nib](assets/i-am-human.jpg)
+# <img src="plugins/i-am-human/assets/icon.png" width="40" alt=""> I am human
+
+Edit drafts in 12 languages. Keep your voice, your facts and the difference between *may* and *will*.
 
 <div align="center" dir="ltr">
 
@@ -7,23 +9,31 @@
 
 </div>
 
-**I am human** helps you edit drafts in ChatGPT and Codex while keeping your voice and the facts.
+## Install in Codex
 
-| Before | After |
-| --- | --- |
-| We anticipate that we may require two additional days to complete the review. | We may need two more days to finish the review. |
+With Git and a recent Codex CLI, paste this line into your terminal.
 
-## ✍️ Try it with your own text
-
-Copy this into ChatGPT and paste your draft underneath. You can try it without installing the plugin.
-
-```text
-Make my text easier to read. Keep my voice and the facts.
-Fix mistakes, but leave clear sentences alone.
-Return only the edited text.
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
 ```
 
-## 📦 Install I am human in ChatGPT
+[ChatGPT](#chatgpt) · [Claude Code](#claude-code) · [Cursor](#cursor) · [macOS setup and updates](#codex-setup)
+
+Open a new Codex chat and try this.
+
+```text
+Use $i-am-human:draft-and-edit-prose to shorten this update.
+Keep the uncertainty. Return only the edit.
+
+We anticipate that we may require two additional days
+to complete the review.
+```
+
+![Codex shortens the draft to “We may need two more days to finish the review.”](assets/codex-demo.gif)
+
+The word **may** matters. Without it, an estimate sounds like a commitment.
+
+## ChatGPT
 
 1. [Download the ZIP](dist/i-am-human-chatgpt.zip?raw=true). Leave it zipped.
 2. In [ChatGPT on the web](https://chatgpt.com/), choose **Plugins → Add ZIP file** and select the ZIP.
@@ -41,6 +51,30 @@ For writing and editing, use i-am-human-project.txt. Follow only the guides rele
 [Plugin import](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Project setup](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
 </details>
+
+## Claude Code
+
+```sh
+claude plugin marketplace add TimurMisharin/i-am-human && claude plugin install i-am-human@i-am-human-local
+```
+
+Start a new session and type `/i-am-human:draft-and-edit-prose` followed by your request and draft.
+
+## Cursor
+
+In **Customize → From GitHub Repository**, enter `https://github.com/TimurMisharin/i-am-human` and select **I am human**.
+
+If your version lacks that option, copy the [entire skill folder](plugins/i-am-human/skills/draft-and-edit-prose) into `.cursor/skills/` in your project. Keep the `references/` folder inside it. In a new chat, type `/draft-and-edit-prose` and paste your request and draft.
+
+## Using the editor
+
+You can try a light edit in ChatGPT without installing anything. Paste your draft below this prompt.
+
+```text
+Make my text easier to read. Keep my voice and the facts.
+Fix mistakes, but leave clear sentences alone.
+Return only the edited text.
+```
 
 <details>
 <summary>💬 More ways to ask</summary>
@@ -63,10 +97,14 @@ You can use Caveman for short chat replies and I am human for the letter you’r
 
 </details>
 
-<details>
-<summary>💻 Codex setup and optional reminder</summary>
+## Codex setup
 
-To install from `main`, paste this block into Terminal (zsh or bash). You need Git and a recent Codex CLI. On macOS the block also looks for the CLI in ChatGPT Desktop.
+Run `codex plugin list --marketplace i-am-human-local` to check for `installed, enabled`.
+
+<details>
+<summary>macOS, the optional reminder, updates and removal</summary>
+
+If Terminal says `codex: command not found` on macOS, this version also checks for the CLI bundled with ChatGPT Desktop. Run it in zsh or bash.
 
 ```sh
 (
@@ -79,7 +117,7 @@ To install from `main`, paste this block into Terminal (zsh or bash). You need G
 )
 ```
 
-Look for `installed, enabled`. In a new local chat, type `$` and select `i-am-human:draft-and-edit-prose`.
+In a new local chat, type `$` and select `i-am-human:draft-and-edit-prose`.
 
 **Optional reminder.** Review the [`SessionStart` command](plugins/i-am-human/plugin.json) and your shell startup files before trusting it in `/hooks`. The reminder needs a POSIX-compatible shell. You can disable it there and keep using the editor. Start a new session after changes.
 
@@ -103,5 +141,7 @@ Check names, numbers, commitments and mixed-language text before sending.
 </details>
 
 ---
+
+[Security](SECURITY.md) · [Rebuild the client manifests and ChatGPT downloads](scripts/package.py) with `python3 scripts/package.py`.
 
 12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.2.0` · [MIT license](LICENSE)

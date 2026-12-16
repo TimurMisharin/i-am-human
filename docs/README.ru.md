@@ -13,6 +13,21 @@
 | --- | --- |
 | Сообщаем, что 12 мая мы произвели оплату обоих счетов. | 12 мая мы оплатили оба счёта. |
 
+## Установка в Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Откройте новый чат в Codex и попробуйте такой запрос.
+
+```text
+$i-am-human:draft-and-edit-prose Сократи сообщение. Сохрани дату и количество счетов.
+Сообщаем, что 12 мая мы произвели оплату обоих счетов.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Попробуйте на своём тексте
 
 Вставьте этот запрос в ChatGPT, а под ним — свой текст. Запрос работает и без плагина.
