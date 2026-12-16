@@ -1,8 +1,15 @@
-# I am human
+![I am human — a fingerprint forms a face around a red pen nib](assets/i-am-human.jpg)
 
-I am human helps you draft, edit, proofread, review and translate prose in local Codex sessions. It asks the model to keep your voice, preserve facts and leave clear writing alone.
+**English** · [עברית](docs/README.he.md) · [Русский](docs/README.ru.md) · [Українська](docs/README.uk.md) · [Eesti](docs/README.et.md) · [العربية](docs/README.ar.md)
+
+# An editor that keeps your voice
+
+**I am human** helps you draft, edit, proofread, review and translate prose in local Codex sessions. It asks the model to keep your voice, preserve facts and leave clear writing alone.
 
 One shared [editorial skill](plugins/i-am-human/skills/draft-and-edit-prose/SKILL.md) draws on six language guides as needed. It covers **English, Hebrew, Russian, Ukrainian, Estonian and Arabic**.
+
+> **Before** · We’re still looking into it. We’ll provide you with an update by Friday.<br>
+> **After** · We’re still looking into it. We’ll update you by Friday.
 
 ## Install from GitHub
 
@@ -22,7 +29,7 @@ Check that the plugin is enabled, then start a fresh local chat. Restart the des
 
 **Automatic selection.** Ask for a writing task in ordinary language. Codex may select the skill when your request matches its description.
 
-> Proofread this sentence and keep the deadline unchanged. “We expects to send an update by Friday.”
+> Shorten “We’re still looking into it. We’ll provide you with an update by Friday.” Keep the promise to send an update by Friday. Don’t promise a fix.
 
 **Manual selection.** Type `$` in Codex and choose `i-am-human:draft-and-edit-prose` from the skill picker. If the skill is available in your ChatGPT workspace, use the `@` picker there. A local installation does not add a cloud copy.
 
