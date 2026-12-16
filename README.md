@@ -1,8 +1,21 @@
 ![I am human — a fingerprint forms a face around a red pen nib](assets/i-am-human.jpg)
 
-**English** · [עברית](docs/README.he.md) · [Русский](docs/README.ru.md) · [Українська](docs/README.uk.md) · [Eesti](docs/README.et.md) · [العربية](docs/README.ar.md)
+<div align="center" dir="ltr">
 
-Copy this into ChatGPT, then paste your text underneath.
+**🇬🇧&nbsp;English** · [🇮🇱&nbsp;עברית](docs/README.he.md) · [🇷🇺&nbsp;Русский](docs/README.ru.md) · [🇺🇦&nbsp;Українська](docs/README.uk.md) · [🇪🇪&nbsp;Eesti](docs/README.et.md) · [🇸🇦&nbsp;العربية](docs/README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](docs/README.de.md) · [🇵🇱&nbsp;Polski](docs/README.pl.md) · [🇫🇷&nbsp;Français](docs/README.fr.md) · [🇪🇸&nbsp;Español](docs/README.es.md) · [🇮🇹&nbsp;Italiano](docs/README.it.md) · [🇨🇳&nbsp;中文](docs/README.zh.md)
+
+</div>
+
+**I am human** helps you edit drafts in ChatGPT and Codex while keeping your voice and the facts.
+
+| Before | After |
+| --- | --- |
+| We anticipate that we may require two additional days to complete the review. | We may need two more days to finish the review. |
+
+## ✍️ Try it with your own text
+
+Copy this into ChatGPT and paste your draft underneath. You can try it without installing the plugin.
 
 ```text
 Make my text easier to read. Keep my voice and the facts.
@@ -10,21 +23,19 @@ Fix mistakes, but leave clear sentences alone.
 Return only the edited text.
 ```
 
-The prompt works on its own. The plugin adds guides for six languages.
+## 📦 Install I am human in ChatGPT
 
-## Install I am human in ChatGPT
-
-1. [Download the ZIP](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip). Leave it zipped.
-2. In [ChatGPT](https://chatgpt.com/), choose **Plugins → Add ZIP file** and select the ZIP.
-3. Open a new chat, type `@` and choose **I am human**.
+1. [Download the ZIP](dist/i-am-human-chatgpt.zip?raw=true). Leave it zipped.
+2. In [ChatGPT on the web](https://chatgpt.com/), choose **Plugins → Add ZIP file** and select the ZIP.
+3. Open a new chat, type `@` and choose **I am human**. Paste your request and your draft, then send them together.
 
 <details>
-<summary>Can’t find “Add ZIP file”?</summary>
+<summary>📁 Can’t find “Add ZIP file”?</summary>
 
-[Download the guide](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt) and add it to a ChatGPT project. Paste this into **Project settings → Instructions** and save.
+[Save the guide as `i-am-human-project.txt`](dist/i-am-human-project.txt?raw=true) and add it to a ChatGPT project. Paste this into **Project settings → Instructions** and save.
 
 ```text
-For writing and editing, use i-am-human-project.txt and the guide for my language.
+For writing and editing, use i-am-human-project.txt. Follow only the guides relevant to the text.
 ```
 
 [Plugin import](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [Project setup](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
@@ -32,7 +43,7 @@ For writing and editing, use i-am-human-project.txt and the guide for my languag
 </details>
 
 <details>
-<summary>More ways to ask</summary>
+<summary>💬 More ways to ask</summary>
 
 ChatGPT or Codex may pick the editor automatically. You can also ask in your own words.
 
@@ -46,16 +57,16 @@ ChatGPT or Codex may pick the editor automatically. You can also ask in your own
 | `/human skip` | Skip the editor for the accompanying task |
 | `/human status` | Describe the visible preference and known state |
 
-These shortcuts apply within the current chat. If one doesn’t work, try the wording on the right.
+These are prompts for this chat. If a shortcut doesn’t work, ask in plain words.
 
 You can use Caveman for short chat replies and I am human for the letter you’re writing.
 
 </details>
 
 <details>
-<summary>Codex setup and optional reminder</summary>
+<summary>💻 Codex setup and optional reminder</summary>
 
-With Git and a current Codex CLI, paste the whole block into Terminal (zsh or bash). On a Mac it also checks for the CLI bundled with ChatGPT Desktop.
+To install from `main`, paste this block into Terminal (zsh or bash). You need Git and a recent Codex CLI. On macOS the block also looks for the CLI in ChatGPT Desktop.
 
 ```sh
 (
@@ -68,37 +79,29 @@ With Git and a current Codex CLI, paste the whole block into Terminal (zsh or ba
 )
 ```
 
-Look for `installed, enabled`. Open a new local chat, type `$` and select `i-am-human:draft-and-edit-prose`. If you already see the skill, skip installation.
+Look for `installed, enabled`. In a new local chat, type `$` and select `i-am-human:draft-and-edit-prose`.
 
-### Optional session reminder · Local Codex only
+**Optional reminder.** Review the [`SessionStart` command](plugins/i-am-human/plugin.json) and your shell startup files before trusting it in `/hooks`. The reminder needs a POSIX-compatible shell. You can disable it there and keep using the editor. Start a new session after changes.
 
-The local installation includes one synchronous `SessionStart` hook in [plugin.json](plugins/i-am-human/plugin.json). It prints a fixed reminder into the model’s context with a one-second timeout. The skill also works with the hook disabled.
+**Update** the catalog with `codex plugin marketplace upgrade i-am-human-local`. Check the installed version, reinstall if needed and review any changed hook.
 
-1. Open **Settings → Hooks** in the desktop app or `/hooks` in the Codex CLI. Review the command and your shell’s startup behavior. Trust the hook only if you approve them.
-2. Start a fresh local session. The reminder does not start an edit or guarantee skill selection.
-3. To stop reminders, disable just this plugin’s `SessionStart` entry in `/hooks`. Leave the plugin enabled and start a new session. Earlier conversations can retain prior context.
+**Remove** the plugin with `codex plugin remove i-am-human@i-am-human-local`. To remove the catalog too, run `codex plugin marketplace remove i-am-human-local`.
 
-### Updates and removal
-
-Run `codex plugin marketplace upgrade i-am-human-local` to refresh the catalog. Check the installed copy, reinstall if needed and review any changed hook before trusting it. Start a fresh session.
-
-To uninstall, run `codex plugin remove i-am-human@i-am-human-local`. To unregister this catalog too, run `codex plugin marketplace remove i-am-human-local`.
+[CLI reference](https://learn.chatgpt.com/docs/cli/reference) · [Hooks](https://learn.chatgpt.com/docs/hooks)
 
 </details>
 
 <details>
-<summary>Privacy and limits</summary>
+<summary>🔒 Privacy and limits</summary>
 
-The ZIP needs manual updates. Only local Codex supports the reminder.
+Update the ZIP or project file manually. Both omit the local Codex reminder.
 
-The hook command ignores its input, writes no files and makes no network requests. The plugin adds no telemetry, external service or runtime dependency. Your host still processes prompts under its own privacy settings. Local installation does not imply local model inference.
+The reminder prints a fixed message. It ignores input, writes no files and makes no network requests. The plugin adds no tracking or runtime dependencies. Your app still processes your text under its own privacy settings.
 
-Version **0.1.0** was checked on Apple Silicon macOS with Codex CLI `0.178.0-alpha.5`. The maintainer confirmed live skill activation and the trusted reminder. Other platforms and shells remain unverified. The hook needs a compatible POSIX-style shell.
-
-OpenAI supports bundled hooks for manually installed Codex desktop plugins. Cloud-coordinated tasks cannot run this local reminder. Plugins with hooks are ineligible for OpenAI’s public directory. Availability depends on your client and workspace policy. Review important edits, especially names, numbers, commitments and mixed-direction text.
-
-[OpenAI packaging](https://developers.openai.com/plugins/build/plugins) · [CLI reference](https://learn.chatgpt.com/docs/cli/reference) · [Hooks](https://learn.chatgpt.com/docs/hooks) · [Skill selection](https://learn.chatgpt.com/docs/skills-and-plugins)
+Check names, numbers, commitments and mixed-language text before sending.
 
 </details>
 
-[MIT license](LICENSE)
+---
+
+12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.2.0` · [MIT license](LICENSE)

@@ -1,8 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "i-am-human",
-  "version": "0.1.0",
-  "description": "Draft, edit, proofread, review and translate natural prose while preserving the writer's meaning and voice in six languages.",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "Draft and edit in 12 languages. Preserve meaning and voice.",
   "extensions": {
     "com.openai": {
       "interface": {
