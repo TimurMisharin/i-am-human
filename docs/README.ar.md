@@ -4,65 +4,39 @@
 
 <div dir="rtl">
 
-# تحرير يحافظ على أسلوبك
-
-تساعدك إضافة **I am human** في كتابة النصوص وتحريرها وتدقيقها ومراجعتها وترجمتها في ChatGPT وجلسات Codex المحلية. تستعين [مهارة تحرير واحدة](../plugins/i-am-human/skills/draft-and-edit-prose/SKILL.md) عند الحاجة بأدلة للإنجليزية والعبرية والروسية والأوكرانية والإستونية والعربية. وتوجّه النموذج إلى الحفاظ على الحقائق وترك الجمل الواضحة كما هي.
-
-> **قبل التحرير** · ما زلنا نبحث عن السبب. سنوافيكم بمستجدات البحث في موعد أقصاه يوم الجمعة.<br>
-> **بعد التحرير** · ما زلنا نبحث عن السبب. سنخبركم بما توصلنا إليه بحلول يوم الجمعة.
-
-## كيف تبدأ في ChatGPT
-
-1. [نزّل ملف ZIP الخاص بالإضافة](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip). اتركه مضغوطًا.
-2. في [موقع ChatGPT](https://chatgpt.com/) افتح <span dir="ltr">**Plugins → Add ZIP file**</span> واختر <span dir="ltr">`i-am-human-chatgpt.zip`</span>. إذا ظهر زر **Install plugin** فاضغط عليه.
-3. ابدأ محادثة جديدة واكتب <span dir="ltr">`@`</span> ثم اختر **I am human**. جرّب الطلب التالي.
+انسخ هذا الطلب إلى ChatGPT وألصق نصّك تحته.
 
 ```text
-صحّح توافق الفعل مع الضمير فقط. أبقِ الموعد كما هو. «نحن سيرسل التقرير بحلول يوم الجمعة.»
+اجعل النص أوضح وحافظ على أسلوبي وعلى جميع الحقائق.
+صحّح الأخطاء واترك الجمل الواضحة كما هي.
+أرسل النص المحرّر فقط.
 ```
 
-التصحيح المتوقع هو «نحن سنرسل التقرير بحلول يوم الجمعة.»
+يمكنك استخدام الطلب دون تثبيت أي شيء. توفّر الإضافة أدلة للتحرير بست لغات.
 
-يحتوي الملف على أدلة اللغات الست. تحتاج إلى تثبيت التحديثات يدويًا. يتوفر التذكير في Codex المحلي.
+## كيف تثبّت I am human في ChatGPT
 
-### لم يظهر خيار إضافة ZIP؟ استخدم مشروعًا في ChatGPT
+1. [نزّل ملف ZIP](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-chatgpt.zip) واتركه مضغوطًا.
+2. في موقع [ChatGPT](https://chatgpt.com/) اختر <span dir="ltr">**Plugins → Add ZIP file**</span> ثم اختر الملف.
+3. ابدأ محادثة جديدة واكتب `@` ثم اختر **I am human**.
 
-[نزّل الدليل النصي](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt) وأضفه إلى مصادر المشروع. افتح <span dir="ltr">**⋯ → Project settings → Instructions**</span> وأضف السطر التالي. احفظ التغييرات وجرّب المثال في محادثة جديدة داخل المشروع. يقتصر استخدام الدليل على ذلك المشروع.
+<details>
+<summary>لم يظهر خيار إضافة ZIP؟</summary>
+
+[نزّل الدليل](https://github.com/TimurMisharin/i-am-human/releases/download/v0.1.0/i-am-human-project.txt) وأضفه إلى مشروع في ChatGPT. ألصق السطر التالي في <span dir="ltr">**Project settings → Instructions**</span> واحفظ التغييرات.
 
 ```text
-عند الكتابة والتحرير، استخدم ملف i-am-human-project.txt ودليل اللغة المناسبة فيه. حافظ على المعنى والحقائق وأسلوبي في الكتابة.
+عند الكتابة والتحرير، استخدم ملف i-am-human-project.txt ودليل اللغة التي أكتب بها.
 ```
 
 [استيراد الإضافة](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [إعداد المشروع](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
-## التثبيت في Codex المحلي
+</details>
 
-تحتاج إلى Git وإصدار حديث من Codex CLI. الصق الأوامر التالية دفعة واحدة في الطرفية (zsh أو bash). على أجهزة Mac يبحث الأمر أيضًا عن واجهة سطر الأوامر المرفقة بتطبيق ChatGPT لسطح المكتب.
+<details>
+<summary>طلبات أخرى يمكنك تجربتها</summary>
 
-</div>
-
-```sh
-(
-  if ! command -v codex >/dev/null 2>&1; then
-    PATH="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin:$PATH"
-  fi
-  codex plugin marketplace add TimurMisharin/i-am-human --ref main &&
-  codex plugin add i-am-human@i-am-human-local &&
-  codex plugin list --marketplace i-am-human-local
-)
-```
-
-<div dir="rtl">
-
-ابحث في النتيجة عن <span dir="ltr">`installed, enabled`</span>. ابدأ محادثة محلية جديدة واكتب <span dir="ltr">`$`</span> ثم اختر <span dir="ltr">`i-am-human:draft-and-edit-prose`</span>. إذا كانت المهارة موجودة بالفعل في القائمة، فلا حاجة لإعادة التثبيت.
-
-## جرّب الإضافة
-
-```text
-اختصر الرسالة التالية مع الإبقاء على وعدنا بإبلاغهم بالمستجدات بحلول يوم الجمعة. لا تَعِد بحل المشكلة بحلول ذلك الموعد. «ما زلنا نبحث عن السبب. سنوافيكم بمستجدات البحث في موعد أقصاه يوم الجمعة.»
-```
-
-قد يختار Codex المهارة تلقائيًا إذا وافقت طلبك. لاختيارها يدويًا، اكتب `$` ثم اختر <span dir="ltr">`i-am-human:draft-and-edit-prose`</span>. في ChatGPT، استخدم `@` إذا كانت المهارة متاحة في مساحة عملك. التثبيت المحلي لا ينشئ نسخة سحابية.
+قد يختار ChatGPT أو Codex المحرّر تلقائيًا. يمكنك أيضًا كتابة طلبك بكلماتك.
 
 | صيغة مختصرة | ما يمكنك طلبه |
 | --- | --- |
@@ -76,13 +50,48 @@
 
 هذه صيغ لطلبات تكتبها في المحادثة. إذا تعامل التطبيق معها بوصفها أوامر، فاكتب طلبك بكلماتك. تسري التفضيلات ما دامت ظاهرة في سياق المحادثة. يمكن أن يختصر Caveman ردود المحادثة بينما يراعي المحرّر النبرة التي تناسب متلقّي الرسالة. تحافظ المهارة على المصطلحات المتخصصة ولا تتحكم في إعدادات الإضافات الأخرى أو ترتيب تشغيلها.
 
-## تذكير اختياري في بداية الجلسة · في Codex المحلي فقط
+</details>
+
+<details>
+<summary>التثبيت في Codex والتذكير الاختياري</summary>
+
+تحتاج إلى Git وإصدار حديث من Codex CLI. الصق الأوامر التالية دفعة واحدة في الطرفية (zsh أو bash). على أجهزة Mac يبحث الأمر أيضًا عن واجهة سطر الأوامر المرفقة بتطبيق ChatGPT لسطح المكتب.
+
+<div dir="ltr">
+
+```sh
+(
+  if ! command -v codex >/dev/null 2>&1; then
+    PATH="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin:$PATH"
+  fi
+  codex plugin marketplace add TimurMisharin/i-am-human --ref main &&
+  codex plugin add i-am-human@i-am-human-local &&
+  codex plugin list --marketplace i-am-human-local
+)
+```
+
+</div>
+
+ابحث في النتيجة عن <span dir="ltr">`installed, enabled`</span>. ابدأ محادثة محلية جديدة واكتب <span dir="ltr">`$`</span> ثم اختر <span dir="ltr">`i-am-human:draft-and-edit-prose`</span>. إذا كانت المهارة موجودة بالفعل في القائمة، فلا حاجة لإعادة التثبيت.
+
+### تذكير اختياري في بداية الجلسة · في Codex المحلي فقط
 
 يتضمن [ملف تعريف الإضافة](../plugins/i-am-human/plugin.json) أمرًا متزامنًا واحدًا يعمل عند حدث `SessionStart`. يضيف الأمر تذكيرًا ثابتًا إلى سياق النموذج، ومهلة تنفيذه ثانية واحدة. لا يبدأ التذكير تحرير النص ولا يضمن اختيار المهارة.
 
 افتح **Settings → Hooks** في تطبيق سطح المكتب أو اكتب <span dir="ltr">`/hooks`</span> في واجهة سطر الأوامر. راجع الأمر وما يُنفّذ عند بدء تشغيل الصدفة قبل منحه الثقة. لإيقاف التذكيرات، عطّل فقط بند `SessionStart` الخاص بهذه الإضافة في <span dir="ltr">`/hooks`</span>. تظل المهارة متاحة. ابدأ جلسة جديدة بعد التغيير، فقد يبقى التذكير في سياق المحادثات السابقة.
 
-## الخصوصية والقيود
+### التحديث والإزالة
+
+لتحديث الدليل، نفّذ <span dir="ltr">`codex plugin marketplace upgrade i-am-human-local`</span>. راجع النسخة المثبّتة وأعد تثبيتها عند الحاجة. إذا تغيّر أمر التذكير، فراجعه قبل منحه الثقة مجددًا، ثم ابدأ جلسة جديدة.
+
+لإزالة الإضافة، نفّذ <span dir="ltr">`codex plugin remove i-am-human@i-am-human-local`</span>. ولإلغاء تسجيل الدليل أيضًا، نفّذ <span dir="ltr">`codex plugin marketplace remove i-am-human-local`</span>.
+
+</details>
+
+<details>
+<summary>الخصوصية والقيود</summary>
+
+تحتاج نسخة ZIP إلى تحديث يدوي. يتوفر التذكير في Codex المحلي فقط.
 
 يتجاهل أمر التذكير مدخلاته ولا يكتب ملفات ولا يرسل طلبات عبر الشبكة. لا تعتمد الإضافة على خدمات خارجية أو حزم برمجية إضافية ولا تجمع بيانات استخدام. يعالج التطبيق طلباتك وفق إعدادات الخصوصية الخاصة به، وقد يعمل النموذج على خادم بعيد.
 
@@ -90,12 +99,10 @@
 
 تدعم OpenAI هذه الأوامر المضمّنة في الإضافات المثبّتة يدويًا في تطبيق Codex لسطح المكتب. لا تستطيع المهام التي تُدار سحابيًا تشغيل التذكير المحلي. ولا تقبل OpenAI الإضافات التي تتضمن هذه الأوامر في دليلها العام. يعتمد التوفّر على التطبيق وسياسة مساحة العمل. قبل مشاركة النص، راجع الأسماء والأرقام والالتزامات والمقاطع التي تجمع بين اتجاهَي الكتابة.
 
-## التحديث والإزالة · في Codex المحلي فقط
+[بنية الإضافة](https://developers.openai.com/plugins/build/plugins) · [مرجع الأوامر](https://learn.chatgpt.com/docs/cli/reference) · [أوامر الأحداث](https://learn.chatgpt.com/docs/hooks) · [اختيار المهارة](https://learn.chatgpt.com/docs/skills-and-plugins)
 
-لتحديث الدليل، نفّذ <span dir="ltr">`codex plugin marketplace upgrade i-am-human-local`</span>. راجع النسخة المثبّتة وأعد تثبيتها عند الحاجة. إذا تغيّر أمر التذكير، فراجعه قبل منحه الثقة مجددًا، ثم ابدأ جلسة جديدة.
+</details>
 
-لإزالة الإضافة، نفّذ <span dir="ltr">`codex plugin remove i-am-human@i-am-human-local`</span>. ولإلغاء تسجيل الدليل أيضًا، نفّذ <span dir="ltr">`codex plugin marketplace remove i-am-human-local`</span>.
-
-[رخصة MIT](../LICENSE) · [بنية الإضافة](https://developers.openai.com/plugins/build/plugins) · [مرجع الأوامر](https://learn.chatgpt.com/docs/cli/reference) · [أوامر الأحداث](https://learn.chatgpt.com/docs/hooks) · [اختيار المهارة](https://learn.chatgpt.com/docs/skills-and-plugins)
+[رخصة MIT](../LICENSE)
 
 </div>
