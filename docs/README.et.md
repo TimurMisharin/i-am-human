@@ -1,8 +1,21 @@
 ![I am human – sõrmejälje joontest moodustub näoprofiil, mille keskel on punane sulepeaots](../assets/i-am-human.jpg)
 
-[English](../README.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · **Eesti** · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [中文](README.zh.md)
+<div align="center" dir="ltr">
 
-Kopeeri need read ChatGPT-sse ja kleebi nende alla oma tekst.
+[🇬🇧&nbsp;English](../README.md) · [🇮🇱&nbsp;עברית](README.he.md) · [🇷🇺&nbsp;Русский](README.ru.md) · [🇺🇦&nbsp;Українська](README.uk.md) · **🇪🇪&nbsp;Eesti** · [🇸🇦&nbsp;العربية](README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · [🇫🇷&nbsp;Français](README.fr.md) · [🇪🇸&nbsp;Español](README.es.md) · [🇮🇹&nbsp;Italiano](README.it.md) · [🇨🇳&nbsp;中文](README.zh.md)
+
+</div>
+
+**I am human** aitab sul ChatGPT-s ja Codexis teksti toimetada nii, et sinu stiil ja kõik faktid säilivad.
+
+| Enne | Pärast |
+| --- | --- |
+| Käesolevaga teatame, et saime mõlemad pakid kätte 3. mail. | Saime mõlemad pakid kätte 3. mail. |
+
+## ✍️ Proovi järele
+
+Kleebi see palve ChatGPT-sse ja lisa selle alla oma tekst. Palve töötab ka ilma pistikprogrammita.
 
 ```text
 Tee mu tekst selgemaks. Säilita minu stiil ja kõik faktid.
@@ -10,16 +23,14 @@ Paranda vead. Jäta selged laused muutmata.
 Saada ainult toimetatud tekst.
 ```
 
-See palve töötab ka ilma pistikprogrammita. I am human **0.2.0** pakub toimetamisjuhiseid 12 keele jaoks. Hiina keeles saab kasutada nii lihtsustatud kui ka traditsioonilisi kirjamärke.
-
-## Kuidas lisada I am human ChatGPT-sse
+## 📦 Kuidas lisada I am human ChatGPT-sse
 
 1. [Laadi ZIP-fail alla](../dist/i-am-human-chatgpt.zip?raw=true). Ära seda lahti paki.
 2. Ava [ChatGPT veebiversioonis](https://chatgpt.com/) **Plugins → Add ZIP file** ja vali ZIP-fail.
-3. Alusta uut vestlust, sisesta `@` ja vali **I am human**.
+3. Alusta uut vestlust, sisesta `@` ja vali **I am human**. Saada oma palve ja tekst ühe sõnumina.
 
 <details>
-<summary>Kas valik „Add ZIP file“ puudub?</summary>
+<summary>📁 Kas valik „Add ZIP file“ puudub?</summary>
 
 [Salvesta juhend nimega `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true) ja lisa see ChatGPT projekti. Ava **Project settings → Instructions**, kleebi sinna järgmine tekst ja salvesta muudatus.
 
@@ -32,7 +43,7 @@ Kirjutades ja toimetades kasuta faili i-am-human-project.txt. Lähtu ainult nend
 </details>
 
 <details>
-<summary>Mida veel küsida</summary>
+<summary>💬 Mida veel küsida</summary>
 
 ChatGPT või Codex võib toimetaja ise valida. Võid oma soovi ka oma sõnadega kirja panna.
 
@@ -51,7 +62,7 @@ Kui lühivorm ei tööta, kirjuta soov oma sõnadega. Võid paluda Cavemanil ves
 </details>
 
 <details>
-<summary>Paigaldamine Codexisse ja valikuline meeldetuletus</summary>
+<summary>💻 Paigaldamine Codexisse ja valikuline meeldetuletus</summary>
 
 Versiooni paigaldamiseks harust `main` kleebi kogu plokk terminali (zsh või bash). Vajad Giti ja Codexi käsurealiidese ajakohast versiooni. Macis otsitakse käsurealiidest ka ChatGPT töölauarakendusest.
 
@@ -77,7 +88,7 @@ Pistikprogrammi eemaldamiseks käivita `codex plugin remove i-am-human@i-am-huma
 </details>
 
 <details>
-<summary>Privaatsus ja piirangud</summary>
+<summary>🔒 Privaatsus ja piirangud</summary>
 
 ZIP-faili ja projektifaili tuleb ise uuendada. Kumbki ei sisalda kohaliku Codexi meeldetuletust.
 
@@ -89,4 +100,6 @@ Enne saatmist kontrolli nimesid, arve, lubadusi ja mitmekeelseid lõike.
 
 </details>
 
-[MIT-litsents](../LICENSE)
+---
+
+12 keelt, sealhulgas hiina keel nii lihtsustatud kui ka traditsioonilises kirjas · `v0.2.0` · [MIT-litsents](../LICENSE)

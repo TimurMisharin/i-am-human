@@ -1,8 +1,21 @@
 ![I am human — профіль людини з ліній відбитка пальця й червоне перо в центрі](../assets/i-am-human.jpg)
 
-[English](../README.md) · [עברית](README.he.md) · [Русский](README.ru.md) · **Українська** · [Eesti](README.et.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [中文](README.zh.md)
+<div align="center" dir="ltr">
 
-Скопіюйте ці рядки в ChatGPT і додайте нижче свій текст.
+[🇬🇧&nbsp;English](../README.md) · [🇮🇱&nbsp;עברית](README.he.md) · [🇷🇺&nbsp;Русский](README.ru.md) · **🇺🇦&nbsp;Українська** · [🇪🇪&nbsp;Eesti](README.et.md) · [🇸🇦&nbsp;العربية](README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · [🇫🇷&nbsp;Français](README.fr.md) · [🇪🇸&nbsp;Español](README.es.md) · [🇮🇹&nbsp;Italiano](README.it.md) · [🇨🇳&nbsp;中文](README.zh.md)
+
+</div>
+
+**I am human** допомагає редагувати тексти в ChatGPT і Codex, зберігаючи ваш стиль і всі факти.
+
+| Було | Стало |
+| --- | --- |
+| Повідомляємо, що 7 квітня ми здійснили повернення коштів за обидва квитки. | 7 квітня ми повернули гроші за обидва квитки. |
+
+## ✍️ Спробуйте на своєму тексті
+
+Вставте цей запит у ChatGPT, а під ним — свій текст. Запит працює й без плагіна.
 
 ```text
 Зроби текст зрозумілішим. Збережи мій стиль і всі факти.
@@ -10,16 +23,14 @@
 Надішли лише готовий текст.
 ```
 
-Запит працює й без установлення плагіна. В I am human **0.2.0** є поради з редагування текстів 12 мовами, зокрема китайською зі спрощеними й традиційними ієрогліфами.
-
-## Як установити I am human у ChatGPT
+## 📦 Як установити I am human у ChatGPT
 
 1. [Завантажте ZIP](../dist/i-am-human-chatgpt.zip?raw=true). Не розпаковуйте архів.
 2. У [вебверсії ChatGPT](https://chatgpt.com/) відкрийте **Plugins → Add ZIP file** і виберіть архів.
-3. Почніть новий чат, введіть `@` і виберіть **I am human**.
+3. Почніть новий чат, введіть `@` і виберіть **I am human**. Надішліть запит і текст одним повідомленням.
 
 <details>
-<summary>Немає пункту «Add ZIP file»?</summary>
+<summary>📁 Немає пункту «Add ZIP file»?</summary>
 
 [Збережіть посібник як `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true) і додайте його до проєкту ChatGPT. Вставте цей текст у **Project settings → Instructions** і збережіть зміни.
 
@@ -32,7 +43,7 @@
 </details>
 
 <details>
-<summary>Про що ще можна попросити</summary>
+<summary>💬 Про що ще можна попросити</summary>
 
 ChatGPT або Codex може вибрати редактор автоматично. Можна просто написати прохання своїми словами.
 
@@ -51,7 +62,7 @@ ChatGPT або Codex може вибрати редактор автоматич
 </details>
 
 <details>
-<summary>Установлення в Codex і нагадування</summary>
+<summary>💻 Установлення в Codex і нагадування</summary>
 
 Щоб установити версію з `main`, вставте весь блок у термінал (zsh або bash). Потрібні Git і нова версія Codex CLI. На Mac команда також шукає CLI у застосунку ChatGPT для комп’ютера.
 
@@ -77,7 +88,7 @@ ChatGPT або Codex може вибрати редактор автоматич
 </details>
 
 <details>
-<summary>Конфіденційність і обмеження</summary>
+<summary>🔒 Конфіденційність і обмеження</summary>
 
 ZIP і файл для проєкту потрібно оновлювати вручну. Вони не містять нагадування для локального Codex.
 
@@ -89,4 +100,6 @@ ZIP і файл для проєкту потрібно оновлювати вр
 
 </details>
 
-[Ліцензія MIT](../LICENSE)
+---
+
+12 мов, зокрема китайська зі спрощеними й традиційними ієрогліфами · `v0.2.0` · [Ліцензія MIT](../LICENSE)

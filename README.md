@@ -1,8 +1,21 @@
 ![I am human — a fingerprint forms a face around a red pen nib](assets/i-am-human.jpg)
 
-**English** · [עברית](docs/README.he.md) · [Русский](docs/README.ru.md) · [Українська](docs/README.uk.md) · [Eesti](docs/README.et.md) · [العربية](docs/README.ar.md) · [Deutsch](docs/README.de.md) · [Polski](docs/README.pl.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md) · [Italiano](docs/README.it.md) · [中文](docs/README.zh.md)
+<div align="center" dir="ltr">
 
-Copy this into ChatGPT, then paste your text underneath.
+**🇬🇧&nbsp;English** · [🇮🇱&nbsp;עברית](docs/README.he.md) · [🇷🇺&nbsp;Русский](docs/README.ru.md) · [🇺🇦&nbsp;Українська](docs/README.uk.md) · [🇪🇪&nbsp;Eesti](docs/README.et.md) · [🇸🇦&nbsp;العربية](docs/README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](docs/README.de.md) · [🇵🇱&nbsp;Polski](docs/README.pl.md) · [🇫🇷&nbsp;Français](docs/README.fr.md) · [🇪🇸&nbsp;Español](docs/README.es.md) · [🇮🇹&nbsp;Italiano](docs/README.it.md) · [🇨🇳&nbsp;中文](docs/README.zh.md)
+
+</div>
+
+**I am human** helps you edit drafts in ChatGPT and Codex while keeping your voice and the facts.
+
+| Before | After |
+| --- | --- |
+| We anticipate that we may require two additional days to complete the review. | We may need two more days to finish the review. |
+
+## ✍️ Try it with your own text
+
+Copy this into ChatGPT and paste your draft underneath. You can try it without installing the plugin.
 
 ```text
 Make my text easier to read. Keep my voice and the facts.
@@ -10,16 +23,14 @@ Fix mistakes, but leave clear sentences alone.
 Return only the edited text.
 ```
 
-The prompt works on its own. I am human **0.2.0** adds editing guides for the 12 languages above, including Mandarin Chinese in Simplified and Traditional scripts.
-
-## Install I am human in ChatGPT
+## 📦 Install I am human in ChatGPT
 
 1. [Download the ZIP](dist/i-am-human-chatgpt.zip?raw=true). Leave it zipped.
 2. In [ChatGPT on the web](https://chatgpt.com/), choose **Plugins → Add ZIP file** and select the ZIP.
-3. Open a new chat, type `@` and choose **I am human**.
+3. Open a new chat, type `@` and choose **I am human**. Paste your request and your draft, then send them together.
 
 <details>
-<summary>Can’t find “Add ZIP file”?</summary>
+<summary>📁 Can’t find “Add ZIP file”?</summary>
 
 [Save the guide as `i-am-human-project.txt`](dist/i-am-human-project.txt?raw=true) and add it to a ChatGPT project. Paste this into **Project settings → Instructions** and save.
 
@@ -32,7 +43,7 @@ For writing and editing, use i-am-human-project.txt. Follow only the guides rele
 </details>
 
 <details>
-<summary>More ways to ask</summary>
+<summary>💬 More ways to ask</summary>
 
 ChatGPT or Codex may pick the editor automatically. You can also ask in your own words.
 
@@ -53,7 +64,7 @@ You can use Caveman for short chat replies and I am human for the letter you’r
 </details>
 
 <details>
-<summary>Codex setup and optional reminder</summary>
+<summary>💻 Codex setup and optional reminder</summary>
 
 To install from `main`, paste this block into Terminal (zsh or bash). You need Git and a recent Codex CLI. On macOS the block also looks for the CLI in ChatGPT Desktop.
 
@@ -81,7 +92,7 @@ Look for `installed, enabled`. In a new local chat, type `$` and select `i-am-hu
 </details>
 
 <details>
-<summary>Privacy and limits</summary>
+<summary>🔒 Privacy and limits</summary>
 
 Update the ZIP or project file manually. Both omit the local Codex reminder.
 
@@ -91,4 +102,6 @@ Check names, numbers, commitments and mixed-language text before sending.
 
 </details>
 
-[MIT license](LICENSE)
+---
+
+12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.2.0` · [MIT license](LICENSE)

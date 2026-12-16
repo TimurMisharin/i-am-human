@@ -1,12 +1,25 @@
 ![I am human — 指纹勾勒出人脸的轮廓，中间是一枚红色笔尖](../assets/i-am-human.jpg)
 
-[English](../README.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Eesti](README.et.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · **中文**
+<div align="center" dir="ltr">
+
+[🇬🇧&nbsp;English](../README.md) · [🇮🇱&nbsp;עברית](README.he.md) · [🇷🇺&nbsp;Русский](README.ru.md) · [🇺🇦&nbsp;Українська](README.uk.md) · [🇪🇪&nbsp;Eesti](README.et.md) · [🇸🇦&nbsp;العربية](README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · [🇫🇷&nbsp;Français](README.fr.md) · [🇪🇸&nbsp;Español](README.es.md) · [🇮🇹&nbsp;Italiano](README.it.md) · **🇨🇳&nbsp;中文**
+
+</div>
 
 [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Codex](#codex)
 
 ## 简体中文
 
-把下面这段话复制到 ChatGPT，再把你的原文贴在后面。
+在 ChatGPT 和 Codex 里，**I am human** 能帮你润色文字，保留你的语气和原文中的事实。
+
+| 修改前 | 修改后 |
+| --- | --- |
+| 请在周五前完成这两份表格的填写工作，并通过电子邮件发给我。 | 请在周五前填好这两份表格，用邮件发给我。 |
+
+### ✍️ 试试看
+
+把下面这段话贴到 ChatGPT 里，再贴上你的原文。没装插件也能试。
 
 ```text
 请把这段话改得更好懂，保留我的语气和原文中的事实。
@@ -14,16 +27,14 @@
 只回复修改后的正文。
 ```
 
-不装插件也能用这段话。I am human **0.2.0** 为上面列出的 12 种语言提供编辑指南，中文支持简体和繁体。
-
-### 在 ChatGPT 中安装 I am human
+### 📦 在 ChatGPT 中安装 I am human
 
 1. [下载 ZIP 文件](../dist/i-am-human-chatgpt.zip?raw=true)，不用解压。
 2. 打开 [ChatGPT 网页版](https://chatgpt.com/)，点击 **Plugins → Add ZIP file**，选择刚下载的文件。
-3. 新建对话，输入 `@`，选择 **I am human**。
+3. 新建对话，输入 `@`，选择 **I am human**。把你的要求和原文一起发出去。
 
 <details>
-<summary>找不到“Add ZIP file”？</summary>
+<summary>📁 找不到“Add ZIP file”？</summary>
 
 [把指南保存为 `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true)，上传到 ChatGPT 项目。打开 **Project settings → Instructions**，粘贴下面这句话并保存。
 
@@ -36,7 +47,7 @@
 </details>
 
 <details>
-<summary>还可以怎么用？</summary>
+<summary>💬 还可以怎么用？</summary>
 
 ChatGPT 或 Codex 可能会自动选用 I am human。你也可以直接说想怎么改。
 
@@ -55,7 +66,7 @@ ChatGPT 或 Codex 可能会自动选用 I am human。你也可以直接说想怎
 </details>
 
 <details>
-<summary>隐私与使用限制</summary>
+<summary>🔒 隐私与使用限制</summary>
 
 ZIP 文件和项目文件都需要手动更新，两者都不含本地 Codex 的提醒功能。
 
@@ -65,9 +76,19 @@ ZIP 文件和项目文件都需要手动更新，两者都不含本地 Codex 的
 
 </details>
 
+支持 12 种语言，中文支持简体和繁体。
+
 ## 繁體中文
 
-把下面這段話複製到 ChatGPT，再把你的原文貼在後面。
+在 ChatGPT 和 Codex 裡，**I am human** 能幫你潤飾文字，保留你的語氣和原文中的事實。
+
+| 修改前 | 修改後 |
+| --- | --- |
+| 我們可能還需要兩天的時間，才能完成這份報告的校對工作。 | 我們可能還要兩天才能校對完這份報告。 |
+
+### ✍️ 試試看
+
+把下面這段話貼到 ChatGPT，再貼上你的原文。沒裝外掛也能試。
 
 ```text
 請把這段話改得更好懂，保留我的語氣和原文中的事實。
@@ -75,16 +96,14 @@ ZIP 文件和项目文件都需要手动更新，两者都不含本地 Codex 的
 只回覆修改後的正文。
 ```
 
-不裝外掛也能用這段話。I am human **0.2.0** 為上方列出的 12 種語言提供編輯指南，中文支援繁體和簡體。
-
-### 在 ChatGPT 安裝 I am human
+### 📦 在 ChatGPT 安裝 I am human
 
 1. [下載 ZIP 檔](../dist/i-am-human-chatgpt.zip?raw=true)，不用解壓縮。
 2. 開啟 [ChatGPT 網頁版](https://chatgpt.com/)，點選 **Plugins → Add ZIP file**，選取剛下載的檔案。
-3. 開啟新對話，輸入 `@`，選擇 **I am human**。
+3. 開啟新對話，輸入 `@`，選擇 **I am human**。把你的要求和原文一起送出。
 
 <details>
-<summary>找不到「Add ZIP file」？</summary>
+<summary>📁 找不到「Add ZIP file」？</summary>
 
 [將指南另存為 `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true)，上傳到 ChatGPT 專案。開啟 **Project settings → Instructions**，貼上下方這句話並儲存。
 
@@ -97,7 +116,7 @@ ZIP 文件和项目文件都需要手动更新，两者都不含本地 Codex 的
 </details>
 
 <details>
-<summary>還能怎麼用？</summary>
+<summary>💬 還能怎麼用？</summary>
 
 ChatGPT 或 Codex 可能會自動選用 I am human。你也可以直接說想怎麼改。
 
@@ -116,7 +135,7 @@ ChatGPT 或 Codex 可能會自動選用 I am human。你也可以直接說想怎
 </details>
 
 <details>
-<summary>隱私與使用限制</summary>
+<summary>🔒 隱私與使用限制</summary>
 
 ZIP 檔和專案檔都需要手動更新，兩者都不含本機版 Codex 的提醒功能。
 
@@ -126,10 +145,12 @@ ZIP 檔和專案檔都需要手動更新，兩者都不含本機版 Codex 的提
 
 </details>
 
+支援 12 種語言，中文支援繁體和簡體。
+
 ## Codex
 
 <details>
-<summary>安装与可选提醒 · 安裝與選用提醒</summary>
+<summary>💻 安装与可选提醒 · 安裝與選用提醒</summary>
 
 **简体**　安装前请准备好 Git 和较新版的 Codex CLI。将下面整段命令粘贴到终端（zsh 或 bash），从 `main` 安装。在 macOS 上，命令还会查找 ChatGPT 桌面版自带的 CLI。
 
@@ -170,4 +191,6 @@ ZIP 檔和專案檔都需要手動更新，兩者都不含本機版 Codex 的提
 
 </details>
 
-[MIT 许可协议 · MIT 授權條款](../LICENSE)
+---
+
+`v0.2.0` · [MIT 许可协议 · MIT 授權條款](../LICENSE)

@@ -1,8 +1,21 @@
 ![I am human — une empreinte digitale dessine un visage autour d’une plume rouge](../assets/i-am-human.jpg)
 
-[English](../README.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Eesti](README.et.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · **Français** · [Español](README.es.md) · [Italiano](README.it.md) · [中文](README.zh.md)
+<div align="center" dir="ltr">
 
-Copiez ces consignes dans ChatGPT, puis collez votre texte à la suite.
+[🇬🇧&nbsp;English](../README.md) · [🇮🇱&nbsp;עברית](README.he.md) · [🇷🇺&nbsp;Русский](README.ru.md) · [🇺🇦&nbsp;Українська](README.uk.md) · [🇪🇪&nbsp;Eesti](README.et.md) · [🇸🇦&nbsp;العربية](README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · **🇫🇷&nbsp;Français** · [🇪🇸&nbsp;Español](README.es.md) · [🇮🇹&nbsp;Italiano](README.it.md) · [🇨🇳&nbsp;中文](README.zh.md)
+
+</div>
+
+Dans ChatGPT et Codex, **I am human** retravaille vos textes en respectant votre style et les faits.
+
+| Avant | Après |
+| --- | --- |
+| Nous devrions être en mesure de vous faire parvenir le devis d’ici vendredi. | Nous devrions pouvoir vous envoyer le devis d’ici vendredi. |
+
+## ✍️ Faites l’essai
+
+Copiez ces consignes dans ChatGPT, puis collez votre texte à la suite. Vous pouvez essayer sans installer le plugin.
 
 ```text
 Rends mon texte plus clair. Garde mon ton et respecte les faits.
@@ -10,16 +23,14 @@ Corrige les erreurs sans toucher aux phrases déjà claires.
 Renvoie uniquement le texte corrigé.
 ```
 
-Ces consignes suffisent pour commencer. I am human **0.2.0** propose des guides de rédaction pour les 12 langues ci-dessus, dont le chinois en caractères simplifiés et traditionnels.
-
-## Installer I am human dans ChatGPT
+## 📦 Installer I am human dans ChatGPT
 
 1. [Téléchargez le fichier ZIP](../dist/i-am-human-chatgpt.zip?raw=true) sans le décompresser.
 2. Dans [ChatGPT sur le Web](https://chatgpt.com/), choisissez **Plugins → Add ZIP file**, puis sélectionnez le fichier ZIP.
-3. Ouvrez une nouvelle conversation, tapez `@` et choisissez **I am human**.
+3. Ouvrez une nouvelle conversation, tapez `@` et choisissez **I am human**. Envoyez votre demande et votre texte dans le même message.
 
 <details>
-<summary>Vous ne trouvez pas « Add ZIP file » ?</summary>
+<summary>📁 Vous ne trouvez pas « Add ZIP file » ?</summary>
 
 [Enregistrez le guide sous le nom `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true) et ajoutez-le à un projet ChatGPT. Dans les paramètres du projet (**Project settings → Instructions**), collez le texte suivant et enregistrez.
 
@@ -32,7 +43,7 @@ Pour rédiger ou corriger un texte, utilise i-am-human-project.txt. Suis uniquem
 </details>
 
 <details>
-<summary>Que peut-on demander à I am human ?</summary>
+<summary>💬 Que peut-on demander à I am human ?</summary>
 
 ChatGPT et Codex peuvent choisir I am human automatiquement. Vous pouvez aussi formuler votre demande avec vos propres mots.
 
@@ -53,7 +64,7 @@ Vous pouvez demander à Caveman de répondre brièvement dans la conversation et
 </details>
 
 <details>
-<summary>Installation dans Codex et rappel facultatif</summary>
+<summary>💻 Installation dans Codex et rappel facultatif</summary>
 
 Pour installer le plugin depuis la branche `main`, collez ce bloc dans le terminal (zsh ou bash). Il vous faut Git et une version récente de Codex CLI. Sur macOS, ces commandes cherchent aussi Codex CLI dans l’application de bureau ChatGPT.
 
@@ -81,7 +92,7 @@ Vérifiez que la mention `installed, enabled` s’affiche. Dans une nouvelle con
 </details>
 
 <details>
-<summary>Confidentialité et limites</summary>
+<summary>🔒 Confidentialité et limites</summary>
 
 Mettez à jour manuellement le ZIP ou le fichier du projet. Aucun des deux ne contient le rappel local de Codex.
 
@@ -91,4 +102,6 @@ Avant l’envoi, vérifiez les noms, les chiffres, les engagements et les passag
 
 </details>
 
-[Licence MIT](../LICENSE)
+---
+
+12 langues, dont le chinois en caractères simplifiés et traditionnels · `v0.2.0` · [Licence MIT](../LICENSE)

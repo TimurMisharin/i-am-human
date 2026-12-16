@@ -1,10 +1,23 @@
 ![I am human — קווי טביעת אצבע יוצרים פרופיל של פנים ובמרכזו ציפורן עט אדומה](../assets/i-am-human.jpg)
 
-[English](../README.md) · **עברית** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Eesti](README.et.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [中文](README.zh.md)
+<div align="center" dir="ltr">
+
+[🇬🇧&nbsp;English](../README.md) · **🇮🇱&nbsp;עברית** · [🇷🇺&nbsp;Русский](README.ru.md) · [🇺🇦&nbsp;Українська](README.uk.md) · [🇪🇪&nbsp;Eesti](README.et.md) · [🇸🇦&nbsp;العربية](README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · [🇫🇷&nbsp;Français](README.fr.md) · [🇪🇸&nbsp;Español](README.es.md) · [🇮🇹&nbsp;Italiano](README.it.md) · [🇨🇳&nbsp;中文](README.zh.md)
+
+</div>
 
 <div dir="rtl">
 
-העתיקו את הבקשה ל־ChatGPT והדביקו מתחתיה את הטקסט שלכם.
+התוסף **I am human** עורך טקסטים ב־ChatGPT וב־Codex ושומר על הסגנון שלכם ועל העובדות.
+
+| לפני העריכה | אחרי העריכה |
+| --- | --- |
+| נבקשכם לדאוג להעברת שני הטפסים אלינו עד ליום חמישי. | אנא שלחו לנו את שני הטפסים עד יום חמישי. |
+
+## ✍️ נסו בעצמכם
+
+העתיקו את הבקשה הבאה ל־ChatGPT והדביקו מתחתיה את הטקסט שלכם. אפשר לנסות גם בלי התוסף.
 
 ```text
 נסחו את הטקסט בצורה ברורה יותר. שמרו על הסגנון שלי ועל כל העובדות.
@@ -12,16 +25,14 @@
 החזירו רק את הטקסט הערוך.
 ```
 
-אפשר להשתמש בבקשה גם בלי להתקין דבר. בגרסה **0.2.0** של I am human יש מדריכי עריכה ל־12 השפות שלמעלה, כולל סינית בכתב מפושט ובכתב מסורתי.
-
-## איך מתקינים את I am human ב־ChatGPT
+## 📦 איך מתקינים את I am human ב־ChatGPT
 
 1. [הורידו את קובץ ה־ZIP](../dist/i-am-human-chatgpt.zip?raw=true) והשאירו אותו דחוס.
 2. באתר [ChatGPT](https://chatgpt.com/) פתחו את <span dir="ltr">**Plugins → Add ZIP file**</span> ובחרו בקובץ.
-3. פתחו שיחה חדשה, הקלידו `@` ובחרו ב־**I am human**.
+3. פתחו שיחה חדשה, הקלידו `@` ובחרו ב־**I am human**. הדביקו את הבקשה ואת הטקסט ושלחו אותם יחד.
 
 <details>
-<summary>אין אפשרות להוסיף ZIP?</summary>
+<summary>📁 אין אפשרות להוסיף ZIP?</summary>
 
 [שמרו את המדריך בשם `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true) והוסיפו אותו לפרויקט ב־ChatGPT. הדביקו את השורה הבאה תחת <span dir="ltr">**Project settings → Instructions**</span> ושמרו את השינויים.
 
@@ -34,7 +45,7 @@
 </details>
 
 <details>
-<summary>מה עוד אפשר לבקש</summary>
+<summary>💬 מה עוד אפשר לבקש</summary>
 
 לפעמים ChatGPT או Codex יבחרו בעורך אוטומטית. אפשר גם לנסח את הבקשה במילים שלכם.
 
@@ -53,7 +64,7 @@
 </details>
 
 <details>
-<summary>התקנה ב־Codex ותזכורת אופציונלית</summary>
+<summary>💻 התקנה ב־Codex ותזכורת אופציונלית</summary>
 
 להתקנה מהענף `main`, הדביקו את כל הקטע במסוף (zsh או bash). צריך Git וגרסה עדכנית של Codex CLI. ב־Mac הפקודה מחפשת את הכלי גם ביישום ChatGPT למחשב.
 
@@ -83,7 +94,7 @@
 </details>
 
 <details>
-<summary>פרטיות ומגבלות</summary>
+<summary>🔒 פרטיות ומגבלות</summary>
 
 את קובץ ה־ZIP ואת הקובץ לפרויקט מעדכנים ידנית. שניהם מגיעים בלי התזכורת של Codex המקומי.
 
@@ -95,6 +106,8 @@
 
 </details>
 
-[רישיון MIT](../LICENSE)
+---
+
+12 שפות, כולל סינית בכתב מפושט ובכתב מסורתי · `v0.2.0` · [רישיון MIT](../LICENSE)
 
 </div>

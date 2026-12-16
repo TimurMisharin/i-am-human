@@ -1,10 +1,23 @@
 ![I am human — خطوط بصمة إصبع ترسم وجهًا من الجانب وفي وسطها سنّ قلم أحمر](../assets/i-am-human.jpg)
 
-[English](../README.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Eesti](README.et.md) · **العربية** · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [中文](README.zh.md)
+<div align="center" dir="ltr">
+
+[🇬🇧&nbsp;English](../README.md) · [🇮🇱&nbsp;עברית](README.he.md) · [🇷🇺&nbsp;Русский](README.ru.md) · [🇺🇦&nbsp;Українська](README.uk.md) · [🇪🇪&nbsp;Eesti](README.et.md) · **🇸🇦&nbsp;العربية**<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · [🇫🇷&nbsp;Français](README.fr.md) · [🇪🇸&nbsp;Español](README.es.md) · [🇮🇹&nbsp;Italiano](README.it.md) · [🇨🇳&nbsp;中文](README.zh.md)
+
+</div>
 
 <div dir="rtl">
 
-انسخ هذا الطلب إلى ChatGPT وألصق نصّك تحته.
+تحرّر إضافة **I am human** نصوصك في ChatGPT وCodex وتحافظ على أسلوبك والحقائق الواردة فيها.
+
+| قبل التحرير | بعد التحرير |
+| --- | --- |
+| من المحتمل أن نحتاج إلى يومين إضافيين لإتمام عملية مراجعة الطلب. | قد نحتاج إلى يومين إضافيين لننتهي من مراجعة الطلب. |
+
+## ✍️ جرّب بنفسك
+
+انسخ الطلب التالي إلى ChatGPT وألصق نصّك تحته. يمكنك تجربته حتى من دون الإضافة.
 
 ```text
 اجعل النص أوضح وحافظ على أسلوبي وعلى جميع الحقائق.
@@ -12,16 +25,14 @@
 أرسل النص المحرّر فقط.
 ```
 
-يمكنك استخدام الطلب دون تثبيت أي شيء. يتضمّن الإصدار **0.2.0** من I am human أدلة للتحرير باللغات الـ12 المذكورة أعلاه، ومنها الصينية بالكتابتين المبسّطة والتقليدية.
-
-## كيف تثبّت I am human في ChatGPT
+## 📦 كيف تثبّت I am human في ChatGPT
 
 1. [نزّل ملف ZIP](../dist/i-am-human-chatgpt.zip?raw=true) واتركه مضغوطًا.
 2. في موقع [ChatGPT](https://chatgpt.com/) اختر <span dir="ltr">**Plugins → Add ZIP file**</span> ثم اختر الملف.
-3. ابدأ محادثة جديدة واكتب `@` ثم اختر **I am human**.
+3. ابدأ محادثة جديدة واكتب `@` ثم اختر **I am human**. أرسل طلبك ونصّك في رسالة واحدة.
 
 <details>
-<summary>لم يظهر خيار إضافة ZIP؟</summary>
+<summary>📁 لم يظهر خيار إضافة ZIP؟</summary>
 
 [احفظ الدليل باسم `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true) وأضفه إلى مشروع في ChatGPT. ألصق السطر التالي في <span dir="ltr">**Project settings → Instructions**</span> واحفظ التغييرات.
 
@@ -34,7 +45,7 @@
 </details>
 
 <details>
-<summary>طلبات أخرى يمكنك تجربتها</summary>
+<summary>💬 طلبات أخرى يمكنك تجربتها</summary>
 
 قد يختار ChatGPT أو Codex المحرّر تلقائيًا. يمكنك أيضًا كتابة طلبك بكلماتك.
 
@@ -53,7 +64,7 @@
 </details>
 
 <details>
-<summary>التثبيت في Codex والتذكير الاختياري</summary>
+<summary>💻 التثبيت في Codex والتذكير الاختياري</summary>
 
 للتثبيت من الفرع `main`، الصق الأوامر التالية دفعة واحدة في الطرفية (zsh أو bash). تحتاج إلى Git وإصدار حديث من Codex CLI. على أجهزة Mac يبحث الأمر أيضًا عن الأداة المرفقة بتطبيق ChatGPT لسطح المكتب.
 
@@ -83,7 +94,7 @@
 </details>
 
 <details>
-<summary>الخصوصية والقيود</summary>
+<summary>🔒 الخصوصية والقيود</summary>
 
 حدّث ملف ZIP وملف المشروع يدويًا. لا يتضمّن أيّ منهما تذكير Codex المحلي.
 
@@ -95,6 +106,8 @@
 
 </details>
 
-[رخصة MIT](../LICENSE)
+---
+
+12 لغة، منها الصينية بالكتابتين المبسّطة والتقليدية · `v0.2.0` · [رخصة MIT](../LICENSE)
 
 </div>

@@ -1,8 +1,21 @@
 ![I am human — le linee di un’impronta digitale disegnano un volto di profilo intorno a un pennino rosso](../assets/i-am-human.jpg)
 
-[English](../README.md) · [עברית](README.he.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Eesti](README.et.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Français](README.fr.md) · [Español](README.es.md) · **Italiano** · [中文](README.zh.md)
+<div align="center" dir="ltr">
 
-Copia queste istruzioni in ChatGPT e incolla il tuo testo subito sotto.
+[🇬🇧&nbsp;English](../README.md) · [🇮🇱&nbsp;עברית](README.he.md) · [🇷🇺&nbsp;Русский](README.ru.md) · [🇺🇦&nbsp;Українська](README.uk.md) · [🇪🇪&nbsp;Eesti](README.et.md) · [🇸🇦&nbsp;العربية](README.ar.md)<br>
+[🇩🇪&nbsp;Deutsch](README.de.md) · [🇵🇱&nbsp;Polski](README.pl.md) · [🇫🇷&nbsp;Français](README.fr.md) · [🇪🇸&nbsp;Español](README.es.md) · **🇮🇹&nbsp;Italiano** · [🇨🇳&nbsp;中文](README.zh.md)
+
+</div>
+
+**I am human** rivede i tuoi testi in ChatGPT e Codex rispettando il tuo stile e i fatti.
+
+| Prima | Dopo |
+| --- | --- |
+| Con la presente le comunichiamo che la riunione del 12 giugno è stata annullata. | La riunione del 12 giugno è stata annullata. |
+
+## ✍️ Fai una prova
+
+Copia queste istruzioni in ChatGPT e incolla il tuo testo subito sotto. Puoi farlo anche senza il plugin.
 
 ```text
 Rendi il mio testo più leggibile. Mantieni il mio stile e non cambiare i fatti.
@@ -10,16 +23,14 @@ Correggi gli errori e lascia come sono le frasi già chiare.
 Restituisci solo il testo corretto.
 ```
 
-Queste istruzioni funzionano anche senza il plugin. I am human **0.2.0** aggiunge guide alla revisione per le 12 lingue elencate sopra, compreso il cinese in caratteri semplificati e tradizionali.
-
-## Come installare I am human in ChatGPT
+## 📦 Come installare I am human in ChatGPT
 
 1. [Scarica il file ZIP](../dist/i-am-human-chatgpt.zip?raw=true) senza decomprimerlo.
 2. Apri [ChatGPT nel browser](https://chatgpt.com/), scegli **Plugins → Add ZIP file** e seleziona il file ZIP.
-3. Apri una nuova chat, digita `@` e scegli **I am human**.
+3. Apri una nuova chat, digita `@` e scegli **I am human**. Invia la richiesta e il testo in un unico messaggio.
 
 <details>
-<summary>Non trovi «Add ZIP file»?</summary>
+<summary>📁 Non trovi «Add ZIP file»?</summary>
 
 [Salva la guida con il nome `i-am-human-project.txt`](../dist/i-am-human-project.txt?raw=true) e aggiungila a un progetto ChatGPT. Apri **Project settings → Instructions**, incolla queste istruzioni e salva.
 
@@ -32,7 +43,7 @@ Quando scrivi o rivedi un testo, usa i-am-human-project.txt. Segui solo le guide
 </details>
 
 <details>
-<summary>Altri modi per chiedere una revisione</summary>
+<summary>💬 Altri modi per chiedere una revisione</summary>
 
 ChatGPT e Codex possono scegliere I am human in automatico. Puoi anche spiegare a parole tue cosa ti serve.
 
@@ -53,7 +64,7 @@ Puoi usare Caveman per avere risposte brevi in chat e I am human per scrivere un
 </details>
 
 <details>
-<summary>Installazione in Codex e promemoria facoltativo</summary>
+<summary>💻 Installazione in Codex e promemoria facoltativo</summary>
 
 Per installare il plugin dal ramo `main`, incolla tutto il blocco nel terminale (zsh o bash). Servono Git e una versione recente di Codex CLI. Su macOS lo script cerca la CLI anche in ChatGPT Desktop.
 
@@ -81,7 +92,7 @@ Verifica che compaia `installed, enabled`. Apri una nuova chat locale, digita `$
 </details>
 
 <details>
-<summary>Privacy e limiti</summary>
+<summary>🔒 Privacy e limiti</summary>
 
 Se usi il file ZIP o il file di progetto, aggiornalo manualmente. Nessuno dei due include il promemoria locale di Codex.
 
@@ -91,4 +102,6 @@ Prima di inviare il testo, ricontrolla nomi, numeri, impegni presi e passaggi in
 
 </details>
 
-[Licenza MIT](../LICENSE)
+---
+
+12 lingue, compreso il cinese in caratteri semplificati e tradizionali · `v0.2.0` · [Licenza MIT](../LICENSE)
