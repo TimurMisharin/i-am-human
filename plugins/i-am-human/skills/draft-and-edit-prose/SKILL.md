@@ -1,6 +1,6 @@
 ---
 name: draft-and-edit-prose
-description: Draft, edit, rewrite, proofread, review, translate or adapt prose in English, Hebrew, Russian, Ukrainian, Estonian and Arabic. Use for requested writing or I am human controls; not pasted text alone, exact copies, code-only tasks or data conversion.
+description: Draft, edit, rewrite, proofread, review, translate or adapt requested prose in English, Hebrew, Russian, Ukrainian, Estonian, Arabic, German, Polish, French, Spanish, Italian or Mandarin Chinese. Honor I am human controls. Skip pasted text alone, exact copies, code-only tasks and data conversion.
 ---
 
 # I am human
@@ -51,7 +51,7 @@ Genre: personal warmth; business owner/request/promise; CV verified experience, 
 
 ## Language guides
 
-Explicit target governs; otherwise preserve each passage’s language or draft for clear audience. Separate explanation/artifact language; clarify ambiguity. Read relevant guides only when useful, not at startup or for literal labels; source guide for translation if needed. Preserve switches, gender, address, variety; script/name alone cannot identify language/dialect. Unsupported: preserve passages where safe, offer general help with caveat. Logical RTL order, host isolation, no invisible marks in literals; unseen rendering unverified.
+Follow the explicit target or preserve each passage’s language, script and variety. Draft for the intended reader. Separate explanation and artifact languages. Clarify material ambiguity. Read only useful guides for editable passages, never at startup or for literal labels. Consult the source guide for translation only when needed. Preserve switches, gender and address. Script or name alone cannot identify language, dialect or region. For unsupported languages or varieties, preserve passages where safe and qualify general help. Keep logical RTL order, use host isolation and never insert invisible marks in literals. Unseen rendering is unverified.
 
 - [English](references/en.md)
 - [Hebrew](references/he.md)
@@ -59,6 +59,12 @@ Explicit target governs; otherwise preserve each passage’s language or draft f
 - [Ukrainian](references/uk.md)
 - [Estonian](references/et.md)
 - [Arabic](references/ar.md)
+- [German](references/de.md)
+- [Polish](references/pl.md)
+- [French](references/fr.md)
+- [Spanish](references/es.md)
+- [Italian](references/it.md)
+- [Mandarin Chinese (Simplified and Traditional)](references/zh.md)
 
 ## Coexistence and privacy
 
