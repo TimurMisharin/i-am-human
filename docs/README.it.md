@@ -119,4 +119,4 @@ Prima di inviare il testo, ricontrolla nomi, numeri, impegni presi e passaggi in
 
 ---
 
-12 lingue, compreso il cinese in caratteri semplificati e tradizionali · `v0.2.0` · [Licenza MIT](../LICENSE)
+12 lingue, compreso il cinese in caratteri semplificati e tradizionali · `v0.3.0` · [Licenza MIT](../LICENSE)

@@ -119,4 +119,4 @@ Przed wysłaniem tekstu sprawdź imiona, nazwiska, nazwy, liczby, zobowiązania 
 
 ---
 
-12 języków, w tym chiński w zapisie uproszczonym i tradycyjnym · `v0.2.0` · [Licencja MIT](../LICENSE)
+12 języków, w tym chiński w zapisie uproszczonym i tradycyjnym · `v0.3.0` · [Licencja MIT](../LICENSE)

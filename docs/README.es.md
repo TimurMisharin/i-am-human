@@ -119,4 +119,4 @@ Antes de enviar el texto, revisa los nombres, las cifras, los compromisos y los 
 
 ---
 
-12 idiomas, incluido el chino mandarín en caracteres simplificados y tradicionales · `v0.2.0` · [Licencia MIT](../LICENSE)
+12 idiomas, incluido el chino mandarín en caracteres simplificados y tradicionales · `v0.3.0` · [Licencia MIT](../LICENSE)

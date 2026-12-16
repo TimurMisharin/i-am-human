@@ -1,4 +1,4 @@
-I am human · 0.2.0 · ChatGPT project reference
+I am human · 0.3.0 · ChatGPT project reference
 https://github.com/TimurMisharin/i-am-human
 
 Use the editorial instructions and only the relevant sections of the 12 language guides below. This file installs no software, commands or hooks.

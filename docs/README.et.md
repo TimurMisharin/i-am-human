@@ -117,4 +117,4 @@ Enne saatmist kontrolli nimesid, arve, lubadusi ja mitmekeelseid lõike.
 
 ---
 
-12 keelt, sealhulgas hiina keel nii lihtsustatud kui ka traditsioonilises kirjas · `v0.2.0` · [MIT-litsents](../LICENSE)
+12 keelt, sealhulgas hiina keel nii lihtsustatud kui ka traditsioonilises kirjas · `v0.3.0` · [MIT-litsents](../LICENSE)
