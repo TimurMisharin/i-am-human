@@ -1,0 +1,17 @@
+{
+  "name": "i-am-human",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty.",
+  "author": {
+    "name": "TimurMisharin"
+  },
+  "homepage": "https://github.com/TimurMisharin/i-am-human",
+  "repository": "https://github.com/TimurMisharin/i-am-human",
+  "keywords": [
+    "writing",
+    "editing",
+    "proofreading",
+    "multilingual"
+  ]
+}

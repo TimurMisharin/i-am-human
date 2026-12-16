@@ -13,6 +13,21 @@
 | --- | --- |
 | Повідомляємо, що 7 квітня ми здійснили повернення коштів за обидва квитки. | 7 квітня ми повернули гроші за обидва квитки. |
 
+## Встановлення в Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Відкрийте новий чат у Codex і спробуйте такий запит.
+
+```text
+$i-am-human:draft-and-edit-prose Скороти повідомлення. Збережи дату й кількість квитків.
+Повідомляємо, що 7 квітня ми здійснили повернення коштів за обидва квитки.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Спробуйте на своєму тексті
 
 Вставте цей запит у ChatGPT, а під ним — свій текст. Запит працює й без плагіна.

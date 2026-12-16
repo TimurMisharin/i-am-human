@@ -13,6 +13,21 @@
 | --- | --- |
 | Wir bitten Sie um Rücksendung der beiden Formulare bis zum 6. Mai. | Bitte schicken Sie uns die beiden Formulare bis zum 6. Mai zurück. |
 
+## Installation in der Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Öffne einen neuen Chat in Codex und probiere diese Bitte aus.
+
+```text
+$i-am-human:draft-and-edit-prose Kürze die Bitte. Behalte die höfliche Anrede und die Frist bei.
+Wir bitten Sie um Rücksendung der beiden Formulare bis zum 6. Mai.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Probier es aus
 
 Kopiere diese Anweisung in ChatGPT und füge darunter deinen Text ein. Das geht auch ohne Plugin.

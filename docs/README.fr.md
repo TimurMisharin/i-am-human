@@ -13,6 +13,21 @@ Dans ChatGPT et Codex, **I am human** retravaille vos textes en respectant votre
 | --- | --- |
 | Nous devrions être en mesure de vous faire parvenir le devis d’ici vendredi. | Nous devrions pouvoir vous envoyer le devis d’ici vendredi. |
 
+## Installation avec Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Ouvrez une nouvelle conversation dans Codex et essayez cette demande.
+
+```text
+$i-am-human:draft-and-edit-prose Raccourcis ce message sans faire de la date une promesse.
+Nous devrions être en mesure de vous faire parvenir le devis d’ici vendredi.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Faites l’essai
 
 Copiez ces consignes dans ChatGPT, puis collez votre texte à la suite. Vous pouvez essayer sans installer le plugin.

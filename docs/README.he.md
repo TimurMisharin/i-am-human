@@ -15,6 +15,29 @@
 | --- | --- |
 | נבקשכם לדאוג להעברת שני הטפסים אלינו עד ליום חמישי. | אנא שלחו לנו את שני הטפסים עד יום חמישי. |
 
+## התקנה ב־Codex CLI
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+</div>
+
+פתחו צ׳אט חדש ב־Codex ונסו את הבקשה הבאה.
+
+<div dir="ltr">
+
+```text
+$i-am-human:draft-and-edit-prose קצר את ההודעה בלי לשנות את הטון או את המועד.
+נבקשכם לדאוג להעברת שני הטפסים אלינו עד ליום חמישי.
+```
+
+</div>
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ נסו בעצמכם
 
 העתיקו את הבקשה הבאה ל־ChatGPT והדביקו מתחתיה את הטקסט שלכם. אפשר לנסות גם בלי התוסף.

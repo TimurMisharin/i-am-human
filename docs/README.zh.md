@@ -17,6 +17,21 @@
 | --- | --- |
 | 请在周五前完成这两份表格的填写工作，并通过电子邮件发给我。 | 请在周五前填好这两份表格，用邮件发给我。 |
 
+### Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+在 Codex 中打开新对话，试试下面的请求。
+
+```text
+$i-am-human:draft-and-edit-prose 请精简这句话，保留截止时间和表格数量。
+请在周五前完成这两份表格的填写工作，并通过电子邮件发给我。
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ### ✍️ 试试看
 
 把下面这段话贴到 ChatGPT 里，再贴上你的原文。没装插件也能试。
@@ -85,6 +100,21 @@ ZIP 文件和项目文件都需要手动更新，两者都不含本地 Codex 的
 | 修改前 | 修改後 |
 | --- | --- |
 | 我們可能還需要兩天的時間，才能完成這份報告的校對工作。 | 我們可能還要兩天才能校對完這份報告。 |
+
+### Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+在 Codex 開啟新對話，試試這個請求。
+
+```text
+$i-am-human:draft-and-edit-prose 請精簡這句話，保留不確定的語氣。
+我們可能還需要兩天的時間，才能完成這份報告的校對工作。
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
 
 ### ✍️ 試試看
 

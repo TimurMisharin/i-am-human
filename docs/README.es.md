@@ -13,6 +13,21 @@
 | --- | --- |
 | Me pongo en contacto contigo para confirmarte la recepción de los dos pagos. | Te confirmo que he recibido los dos pagos. |
 
+## Instalación en Codex CLI
+
+```sh
+codex plugin marketplace add TimurMisharin/i-am-human && codex plugin add i-am-human@i-am-human-local
+```
+
+Abre un chat nuevo en Codex y prueba esta petición.
+
+```text
+$i-am-human:draft-and-edit-prose Acorta el mensaje. Mantén el tono y el número de pagos.
+Me pongo en contacto contigo para confirmarte la recepción de los dos pagos.
+```
+
+[Claude Code](../README.md#claude-code) · [Cursor](../README.md#cursor) · [Codex GIF](../assets/codex-demo.gif)
+
 ## ✍️ Pruébalo
 
 Copia estas instrucciones en ChatGPT y pega tu texto debajo. También funcionan sin el plugin.
