@@ -1,0 +1,14 @@
+{
+  "name": "i-am-human-local",
+  "owner": {
+    "name": "TimurMisharin"
+  },
+  "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty.",
+  "plugins": [
+    {
+      "name": "i-am-human",
+      "source": "./plugins/i-am-human",
+      "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty."
+    }
+  ]
+}

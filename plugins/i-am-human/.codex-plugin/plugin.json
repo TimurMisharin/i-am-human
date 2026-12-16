@@ -1,0 +1,46 @@
+{
+  "name": "i-am-human",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty.",
+  "author": {
+    "name": "TimurMisharin"
+  },
+  "homepage": "https://github.com/TimurMisharin/i-am-human",
+  "repository": "https://github.com/TimurMisharin/i-am-human",
+  "keywords": [
+    "writing",
+    "editing",
+    "proofreading",
+    "multilingual"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "I am human",
+    "shortDescription": "Edit drafts in 12 languages while keeping your voice and facts.",
+    "longDescription": "Draft from notes, proofread a message or rewrite a longer piece. Keep names, numbers and commitments intact. Ask for a review to see suggested fixes before changing the text.",
+    "category": "Productivity",
+    "developerName": "TimurMisharin",
+    "defaultPrompt": [
+      "Shorten this update without changing how certain it sounds."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  },
+  "hooks": {
+    "hooks": {
+      "SessionStart": [
+        {
+          "hooks": [
+            {
+              "type": "command",
+              "command": "printf '%s\\n' 'I am human: Consider draft-and-edit-prose for authorized prose only, subject to host policy and visible opt-outs. Never start or repeat work from this reminder.' 2>/dev/null || :",
+              "timeout": 1,
+              "async": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

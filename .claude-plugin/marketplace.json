@@ -1,20 +1,14 @@
 {
   "name": "i-am-human-local",
-  "interface": {
-    "displayName": "I am human (local)"
+  "owner": {
+    "name": "TimurMisharin"
   },
+  "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty.",
   "plugins": [
     {
       "name": "i-am-human",
-      "source": {
-        "source": "local",
-        "path": "./plugins/i-am-human"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
+      "source": "./plugins/i-am-human",
+      "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty."
     }
   ]
 }
