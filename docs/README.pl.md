@@ -96,7 +96,7 @@ Do instalacji z gałęzi `main` potrzebujesz narzędzia Git i aktualnej wersji C
 
 Sprawdź, czy widzisz `installed, enabled`. W nowym lokalnym czacie wpisz `$` i wybierz `i-am-human:draft-and-edit-prose`.
 
-**Opcjonalne przypomnienie.** Zanim zezwolisz na uruchamianie [polecenia `SessionStart`](../plugins/i-am-human/plugin.json) w `/hooks`, sprawdź jego treść i pliki startowe powłoki. Przypomnienie wymaga powłoki zgodnej z POSIX. Możesz je wyłączyć w `/hooks` i nadal korzystać z wtyczki. Po zmianach rozpocznij nową sesję.
+**Opcjonalne przypomnienie.** Zanim zezwolisz na uruchamianie [polecenia `SessionStart`](../plugins/i-am-human/hooks.json) w `/hooks`, sprawdź jego treść i pliki startowe powłoki. Przypomnienie wymaga powłoki zgodnej z POSIX. Możesz je wyłączyć w `/hooks` i nadal korzystać z wtyczki. Po zmianach rozpocznij nową sesję.
 
 **Aktualizacja.** Odśwież katalog poleceniem `codex plugin marketplace upgrade i-am-human-local`. Sprawdź wersję wtyczki i w razie potrzeby zainstaluj ją ponownie. Jeśli polecenie przypomnienia się zmieniło, sprawdź je jeszcze raz.
 
@@ -119,4 +119,4 @@ Przed wysłaniem tekstu sprawdź imiona, nazwiska, nazwy, liczby, zobowiązania 
 
 ---
 
-12 języków, w tym chiński w zapisie uproszczonym i tradycyjnym · `v0.3.0` · [Licencja MIT](../LICENSE)
+12 języków, w tym chiński w zapisie uproszczonym i tradycyjnym · `v0.3.1` · [Licencja MIT](../LICENSE)

@@ -96,7 +96,7 @@ Du brauchst Git und eine aktuelle Version der Codex CLI. Kopiere für die Instal
 
 In der Ausgabe sollte `installed, enabled` stehen. Öffne einen neuen lokalen Chat, tippe `$` ein und wähle `i-am-human:draft-and-edit-prose`.
 
-**Optionale Erinnerung.** Prüfe den [Befehl für `SessionStart`](../plugins/i-am-human/plugin.json) und die Startdateien deiner Shell, bevor du den Hook unter `/hooks` zulässt. Die Erinnerung braucht eine POSIX-kompatible Shell. Du kannst sie dort deaktivieren und I am human weiter nutzen. Starte nach Änderungen eine neue Sitzung.
+**Optionale Erinnerung.** Prüfe den [Befehl für `SessionStart`](../plugins/i-am-human/hooks.json) und die Startdateien deiner Shell, bevor du den Hook unter `/hooks` zulässt. Die Erinnerung braucht eine POSIX-kompatible Shell. Du kannst sie dort deaktivieren und I am human weiter nutzen. Starte nach Änderungen eine neue Sitzung.
 
 **Aktualisieren.** Mit `codex plugin marketplace upgrade i-am-human-local` aktualisierst du den Katalog. Prüfe die installierte Version und installiere das Plugin bei Bedarf erneut. Sieh dir den Hook noch einmal an, falls er sich geändert hat.
 
@@ -119,4 +119,4 @@ Prüfe vor dem Versenden Namen, Zahlen, Zusagen und mehrsprachige Passagen.
 
 ---
 
-12 Sprachen, darunter Chinesisch mit Kurz- und Langzeichen · `v0.3.0` · [MIT-Lizenz](../LICENSE)
+12 Sprachen, darunter Chinesisch mit Kurz- und Langzeichen · `v0.3.1` · [MIT-Lizenz](../LICENSE)

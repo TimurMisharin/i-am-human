@@ -94,7 +94,7 @@ Versiooni paigaldamiseks harust `main` kleebi kogu plokk terminali (zsh või bas
 
 Otsi tulemusest märget `installed, enabled`. Ava uus kohalik vestlus, sisesta `$` ja vali `i-am-human:draft-and-edit-prose`.
 
-**Valikuline meeldetuletus.** Enne käivitamise lubamist menüüs `/hooks` vaata üle [käsk `SessionStart`](../plugins/i-am-human/plugin.json) ja käsukesta käivitusfailid. Vaja on POSIX-iga ühilduvat käsukesta. Samas menüüs saad meeldetuletuse välja lülitada ja toimetajat edasi kasutada. Pärast muudatusi alusta uut seanssi.
+**Valikuline meeldetuletus.** Enne käivitamise lubamist menüüs `/hooks` vaata üle [käsk `SessionStart`](../plugins/i-am-human/hooks.json) ja käsukesta käivitusfailid. Vaja on POSIX-iga ühilduvat käsukesta. Samas menüüs saad meeldetuletuse välja lülitada ja toimetajat edasi kasutada. Pärast muudatusi alusta uut seanssi.
 
 Kataloogi värskendamiseks käivita `codex plugin marketplace upgrade i-am-human-local`. Kontrolli paigaldatud koopiat ja vajaduse korral paigalda pistikprogramm uuesti. Vaata muudetud haak enne selle lubamist üle. Alusta uut seanssi.
 
@@ -117,4 +117,4 @@ Enne saatmist kontrolli nimesid, arve, lubadusi ja mitmekeelseid lõike.
 
 ---
 
-12 keelt, sealhulgas hiina keel nii lihtsustatud kui ka traditsioonilises kirjas · `v0.3.0` · [MIT-litsents](../LICENSE)
+12 keelt, sealhulgas hiina keel nii lihtsustatud kui ka traditsioonilises kirjas · `v0.3.1` · [MIT-litsents](../LICENSE)

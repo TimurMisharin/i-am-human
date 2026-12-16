@@ -96,7 +96,7 @@ Pour installer le plugin depuis la branche `main`, collez ce bloc dans le termin
 
 Vérifiez que la mention `installed, enabled` s’affiche. Dans une nouvelle conversation locale, tapez `$` et sélectionnez `i-am-human:draft-and-edit-prose`.
 
-**Rappel facultatif.** Vérifiez la [commande `SessionStart`](../plugins/i-am-human/plugin.json) et les fichiers de démarrage de votre shell avant d’autoriser le rappel dans `/hooks`. Il faut un shell compatible POSIX. Vous pouvez désactiver le rappel dans ce même menu et continuer à utiliser I am human. Ouvrez une nouvelle session après chaque changement.
+**Rappel facultatif.** Vérifiez la [commande `SessionStart`](../plugins/i-am-human/hooks.json) et les fichiers de démarrage de votre shell avant d’autoriser le rappel dans `/hooks`. Il faut un shell compatible POSIX. Vous pouvez désactiver le rappel dans ce même menu et continuer à utiliser I am human. Ouvrez une nouvelle session après chaque changement.
 
 **Mise à jour.** Actualisez le catalogue avec `codex plugin marketplace upgrade i-am-human-local`. Vérifiez la version installée et réinstallez le plugin si nécessaire. Si la commande du rappel a changé, relisez-la.
 
@@ -119,4 +119,4 @@ Avant l’envoi, vérifiez les noms, les chiffres, les engagements et les passag
 
 ---
 
-12 langues, dont le chinois en caractères simplifiés et traditionnels · `v0.3.0` · [Licence MIT](../LICENSE)
+12 langues, dont le chinois en caractères simplifiés et traditionnels · `v0.3.1` · [Licence MIT](../LICENSE)

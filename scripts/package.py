@@ -17,6 +17,9 @@ def write_json(path, data):
 
 
 manifest = json.loads((plugin / "plugin.json").read_bytes())
+openai = manifest["extensions"]["com.openai"]
+if openai["hooks"] != "./hooks.json" or not (plugin / "hooks.json").is_file():
+    raise ValueError("The Codex Marketplace needs a path to the bundled hooks.json file")
 metadata = {k: v for k, v in manifest.items() if k not in ("$schema", "extensions")}
 catalog = json.loads((root / ".agents/plugins/marketplace.json").read_bytes())
 marketplace = {
@@ -35,13 +38,13 @@ for client in (".claude-plugin", ".cursor-plugin"):
 
 # Older Codex catalogs read top-level fields instead of the portable extension.
 write_json(plugin / ".codex-plugin/plugin.json", {
-    **metadata, "skills": "./skills/", **manifest["extensions"]["com.openai"]
+    **metadata, "skills": "./skills/", **openai
 })
 (plugin / "LICENSE").write_bytes(license_text)
 (plugin / "SECURITY.md").write_bytes((root / "SECURITY.md").read_bytes())
 
 # The ChatGPT copy uses the same skill without the local Codex reminder.
-del manifest["extensions"]["com.openai"]["hooks"]
+del openai["hooks"]
 body = skill.read_text(encoding="utf-8").split("---\n", 2)[2].strip()
 link = r"\[([^\]]+)\]\(references/([a-z]{2})\.md\)"
 codes = [code for _, code in re.findall(link, body)]
@@ -54,7 +57,7 @@ with ZipFile(dist / "i-am-human-chatgpt.zip", "w") as archive:
     # Keep the MIT notice in the archive without adding a runtime file.
     archive.comment = license_text
     files = {"plugin.json": (json.dumps(manifest, indent=2) + "\n").encode()}
-    for path in [skill, *guides, plugin / "assets/icon.png"]:
+    for path in [skill, *guides, plugin / openai["interface"]["composerIcon"]]:
         files[path.relative_to(plugin).as_posix()] = path.read_bytes()
     for name, content in files.items():
         entry = ZipInfo(name, (1980, 1, 1, 0, 0, 0))

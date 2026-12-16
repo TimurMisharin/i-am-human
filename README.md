@@ -1,4 +1,4 @@
-# <img src="plugins/i-am-human/assets/icon.png" width="40" alt=""> I am human
+# <img src="plugins/i-am-human/assets/icon.svg" width="40" alt=""> I am human
 
 Edit drafts in 12 languages. Keep your voice, your facts and the difference between *may* and *will*.
 
@@ -119,7 +119,7 @@ If Terminal says `codex: command not found` on macOS, this version also checks f
 
 In a new local chat, type `$` and select `i-am-human:draft-and-edit-prose`.
 
-**Optional reminder.** Review the [`SessionStart` command](plugins/i-am-human/plugin.json) and your shell startup files before trusting it in `/hooks`. The reminder needs a POSIX-compatible shell. You can disable it there and keep using the editor. Start a new session after changes.
+**Optional reminder.** Review the [`SessionStart` command](plugins/i-am-human/hooks.json) and your shell startup files before trusting it in `/hooks`. The reminder needs a POSIX-compatible shell. You can disable it there and keep using the editor. Start a new session after changes.
 
 **Update** the catalog with `codex plugin marketplace upgrade i-am-human-local`. Check the installed version, reinstall if needed and review any changed hook.
 
@@ -144,4 +144,4 @@ Check names, numbers, commitments and mixed-language text before sending.
 
 [Security](SECURITY.md) · [Rebuild the client manifests and ChatGPT downloads](scripts/package.py) with `python3 scripts/package.py`.
 
-12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.3.0` · [MIT license](LICENSE)
+12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.3.1` · [MIT license](LICENSE)

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "i-am-human",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "license": "MIT",
   "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty.",
   "author": { "name": "TimurMisharin" },
@@ -17,25 +17,10 @@
         "category": "Productivity",
         "developerName": "TimurMisharin",
         "defaultPrompt": ["Shorten this update without changing how certain it sounds."],
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
       },
-      "hooks": {
-        "hooks": {
-          "SessionStart": [
-            {
-              "hooks": [
-                {
-                  "type": "command",
-                  "command": "printf '%s\\n' 'I am human: Consider draft-and-edit-prose for authorized prose only, subject to host policy and visible opt-outs. Never start or repeat work from this reminder.' 2>/dev/null || :",
-                  "timeout": 1,
-                  "async": false
-                }
-              ]
-            }
-          ]
-        }
-      }
+      "hooks": "./hooks.json"
     }
   }
 }

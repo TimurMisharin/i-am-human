@@ -96,7 +96,7 @@ Per installare il plugin dal ramo `main`, incolla tutto il blocco nel terminale 
 
 Verifica che compaia `installed, enabled`. Apri una nuova chat locale, digita `$` e scegli `i-am-human:draft-and-edit-prose`.
 
-**Promemoria facoltativo.** Prima di autorizzare il [comando `SessionStart`](../plugins/i-am-human/plugin.json) in `/hooks`, controlla il comando e i file di avvio della shell. Il promemoria richiede una shell compatibile con POSIX. Puoi disattivarlo in `/hooks` e continuare a usare il plugin. Dopo ogni modifica, avvia una nuova sessione.
+**Promemoria facoltativo.** Prima di autorizzare il [comando `SessionStart`](../plugins/i-am-human/hooks.json) in `/hooks`, controlla il comando e i file di avvio della shell. Il promemoria richiede una shell compatibile con POSIX. Puoi disattivarlo in `/hooks` e continuare a usare il plugin. Dopo ogni modifica, avvia una nuova sessione.
 
 **Per aggiornare il catalogo**, esegui `codex plugin marketplace upgrade i-am-human-local`. Controlla la versione installata, reinstalla il plugin se necessario e verifica eventuali modifiche all’hook.
 
@@ -119,4 +119,4 @@ Prima di inviare il testo, ricontrolla nomi, numeri, impegni presi e passaggi in
 
 ---
 
-12 lingue, compreso il cinese in caratteri semplificati e tradizionali · `v0.3.0` · [Licenza MIT](../LICENSE)
+12 lingue, compreso il cinese in caratteri semplificati e tradizionali · `v0.3.1` · [Licenza MIT](../LICENSE)

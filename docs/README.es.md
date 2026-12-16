@@ -96,7 +96,7 @@ Para instalar el plugin desde `main`, pega este bloque en la terminal (zsh o bas
 
 Comprueba que aparezca `installed, enabled`. En un chat local nuevo, escribe `$` y selecciona `i-am-human:draft-and-edit-prose`.
 
-**Recordatorio opcional.** Antes de autorizarlo en `/hooks`, revisa el [comando de `SessionStart`](../plugins/i-am-human/plugin.json) y los archivos de inicio de tu intérprete de comandos. El recordatorio requiere un intérprete compatible con POSIX. Puedes desactivarlo en `/hooks` y seguir usando el editor. Tras los cambios, inicia una nueva sesión.
+**Recordatorio opcional.** Antes de autorizarlo en `/hooks`, revisa el [comando de `SessionStart`](../plugins/i-am-human/hooks.json) y los archivos de inicio de tu intérprete de comandos. El recordatorio requiere un intérprete compatible con POSIX. Puedes desactivarlo en `/hooks` y seguir usando el editor. Tras los cambios, inicia una nueva sesión.
 
 **Para actualizar el catálogo**, ejecuta `codex plugin marketplace upgrade i-am-human-local`. Comprueba la versión instalada, vuelve a instalar el plugin si hace falta y revisa el hook si ha cambiado.
 
@@ -119,4 +119,4 @@ Antes de enviar el texto, revisa los nombres, las cifras, los compromisos y los 
 
 ---
 
-12 idiomas, incluido el chino mandarín en caracteres simplificados y tradicionales · `v0.3.0` · [Licencia MIT](../LICENSE)
+12 idiomas, incluido el chino mandarín en caracteres simplificados y tradicionales · `v0.3.1` · [Licencia MIT](../LICENSE)

@@ -201,7 +201,7 @@ ZIP 檔和專案檔都需要手動更新，兩者都不含本機版 Codex 的提
 
 看到 `installed, enabled` 后，在新的本地对话中输入 `$`，选择 `i-am-human:draft-and-edit-prose`。
 
-**可选提醒**　在 `/hooks` 中设为信任前，请先检查 [`SessionStart` 命令](../plugins/i-am-human/plugin.json) 和 shell 启动文件。提醒需要兼容 POSIX 的 shell。在 `/hooks` 中关闭提醒后，仍可使用编辑功能。更改后请新建对话。
+**可选提醒**　在 `/hooks` 中设为信任前，请先检查 [`SessionStart` 命令](../plugins/i-am-human/hooks.json) 和 shell 启动文件。提醒需要兼容 POSIX 的 shell。在 `/hooks` 中关闭提醒后，仍可使用编辑功能。更改后请新建对话。
 
 **更新**　运行 `codex plugin marketplace upgrade i-am-human-local` 刷新目录。检查已安装的版本，必要时重新安装。如果钩子有变化，请重新检查。
 
@@ -211,7 +211,7 @@ ZIP 檔和專案檔都需要手動更新，兩者都不含本機版 Codex 的提
 
 看到 `installed, enabled` 後，在本機開啟新對話，輸入 `$`，選擇 `i-am-human:draft-and-edit-prose`。
 
-**選用提醒**　在 `/hooks` 中設為信任前，請先檢查 [`SessionStart` 指令](../plugins/i-am-human/plugin.json) 和 shell 啟動檔。提醒需要相容於 POSIX 的 shell。在 `/hooks` 中關閉提醒後，仍可使用編輯功能。變更後請開啟新對話。
+**選用提醒**　在 `/hooks` 中設為信任前，請先檢查 [`SessionStart` 指令](../plugins/i-am-human/hooks.json) 和 shell 啟動檔。提醒需要相容於 POSIX 的 shell。在 `/hooks` 中關閉提醒後，仍可使用編輯功能。變更後請開啟新對話。
 
 **更新**　執行 `codex plugin marketplace upgrade i-am-human-local` 重新整理目錄。檢查已安裝的版本，必要時重新安裝。如果掛鉤有變動，請重新檢查。
 
@@ -223,4 +223,4 @@ ZIP 檔和專案檔都需要手動更新，兩者都不含本機版 Codex 的提
 
 ---
 
-`v0.3.0` · [MIT 许可协议 · MIT 授權條款](../LICENSE)
+`v0.3.1` · [MIT 许可协议 · MIT 授權條款](../LICENSE)

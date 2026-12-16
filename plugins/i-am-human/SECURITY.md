@@ -13,5 +13,5 @@ processes drafts under its own data settings. The plugin has no server,
 credentials, telemetry or third-party runtime dependencies.
 
 The optional Codex session hook prints a fixed reminder. Inspect the command
-in `plugin.json` and your shell startup files before approving it. Leave it
+in the plugin’s `hooks.json` file and your shell startup files before approving it. Leave it
 disabled if you only want the skill. The ChatGPT ZIP omits the hook.
