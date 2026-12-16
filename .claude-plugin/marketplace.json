@@ -1,0 +1,20 @@
+{
+  "name": "i-am-human-local",
+  "interface": {
+    "displayName": "I am human (local)"
+  },
+  "plugins": [
+    {
+      "name": "i-am-human",
+      "source": {
+        "source": "local",
+        "path": "./plugins/i-am-human"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
