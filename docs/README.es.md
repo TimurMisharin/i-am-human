@@ -65,7 +65,8 @@ ChatGPT y Codex pueden elegir el editor automáticamente. También puedes usar e
 | Atajo | Qué puedes pedir |
 | --- | --- |
 | `/human` | Retocar el texto o preparar un borrador a partir de tus notas |
-| `/human rewrite` | Reorganizar el texto |
+| `/human clean` | Eliminar los caracteres invisibles insertados por error sin cambiar la redacción |
+| `/human rewrite` | Reformular o reorganizar el texto |
 | `/human review` | Señalar problemas sin reescribir el texto |
 | `/human proofread` | Corregir solo los errores claros |
 | `/human on` · `/human off` | Dar preferencia al editor o ponerlo en pausa en este chat |

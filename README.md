@@ -84,7 +84,8 @@ ChatGPT or Codex may pick the editor automatically. You can also ask in your own
 | Chat shorthand | What to ask for |
 | --- | --- |
 | `/human` | Edit lightly or draft from notes |
-| `/human rewrite` | Restructure the text |
+| `/human clean` | Remove accidental invisible characters without changing the wording |
+| `/human rewrite` | Rephrase or restructure the text |
 | `/human review` | Report issues without rewriting |
 | `/human proofread` | Fix clear errors only |
 | `/human on` · `/human off` | Prefer or pause the editor in this chat |
@@ -92,6 +93,8 @@ ChatGPT or Codex may pick the editor automatically. You can also ask in your own
 | `/human status` | Describe the visible preference and known state |
 
 These are prompts for this chat. If a shortcut doesn’t work, ask in plain words.
+
+The editor also checks for stray invisible characters as it writes or edits. It keeps intentional spacing, text direction and emoji sequences. When in doubt, it leaves the character alone.
 
 You can use Caveman for short chat replies and I am human for the letter you’re writing.
 
@@ -135,6 +138,8 @@ In a new local chat, type `$` and select `i-am-human:draft-and-edit-prose`.
 Update the ZIP or project file manually. Both omit the local Codex reminder.
 
 The reminder prints a fixed message. It ignores input, writes no files and makes no network requests. The plugin adds no tracking or runtime dependencies. Your app still processes your text under its own privacy settings.
+
+The editor can miss invisible characters. Neither cleanup nor rewriting can verify that a statistical watermark is gone, prove authorship or guarantee a detector result.
 
 Check names, numbers, commitments and mixed-language text before sending.
 
