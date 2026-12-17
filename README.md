@@ -149,4 +149,4 @@ Check names, numbers, commitments and mixed-language text before sending.
 
 [Security](SECURITY.md) · [Rebuild the client manifests and ChatGPT downloads](scripts/package.py) with `python3 scripts/package.py`.
 
-12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.3.1` · [MIT license](LICENSE)
+12 languages, including Mandarin Chinese in Simplified and Traditional scripts · `v0.4.0` · [MIT license](LICENSE)
