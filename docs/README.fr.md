@@ -120,4 +120,4 @@ Avant l’envoi, vérifiez les noms, les chiffres, les engagements et les passag
 
 ---
 
-12 langues, dont le chinois en caractères simplifiés et traditionnels · `v0.3.1` · [Licence MIT](../LICENSE)
+12 langues, dont le chinois en caractères simplifiés et traditionnels · `v0.4.0` · [Licence MIT](../LICENSE)

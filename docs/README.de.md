@@ -120,4 +120,4 @@ Prüfe vor dem Versenden Namen, Zahlen, Zusagen und mehrsprachige Passagen.
 
 ---
 
-12 Sprachen, darunter Chinesisch mit Kurz- und Langzeichen · `v0.3.1` · [MIT-Lizenz](../LICENSE)
+12 Sprachen, darunter Chinesisch mit Kurz- und Langzeichen · `v0.4.0` · [MIT-Lizenz](../LICENSE)
