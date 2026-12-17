@@ -65,7 +65,8 @@ ChatGPT e Codex possono scegliere I am human in automatico. Puoi anche spiegare 
 | Scorciatoia | Cosa chiedere |
 | --- | --- |
 | `/human` | Ritocca il testo o prepara una bozza dai miei appunti |
-| `/human rewrite` | Riorganizza il testo |
+| `/human clean` | Rimuovi i caratteri invisibili inseriti per errore senza riformulare il testo |
+| `/human rewrite` | Riformula o riorganizza il testo |
 | `/human review` | Segnala i problemi senza riscrivere il testo |
 | `/human proofread` | Correggi solo gli errori evidenti |
 | `/human on` · `/human off` | Dai la preferenza a I am human o sospendine l’uso in questa chat |

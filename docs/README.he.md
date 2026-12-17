@@ -75,6 +75,7 @@ $i-am-human:draft-and-edit-prose קצר את ההודעה בלי לשנות את
 | קיצור בשיחה | מה אפשר לבקש |
 | --- | --- |
 | <span dir="ltr">`/human`</span> | עריכה קלה או ניסוח טיוטה לפי נקודות |
+| <span dir="ltr">`/human clean`</span> | הסרת תווים בלתי נראים שנוספו בטעות בלי לשנות את הניסוח |
 | <span dir="ltr">`/human rewrite`</span> | שינוי המבנה ושכתוב הטקסט |
 | <span dir="ltr">`/human review`</span> | משוב בלי לשכתב |
 | <span dir="ltr">`/human proofread`</span> | תיקון טעויות ברורות בלבד |

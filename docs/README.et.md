@@ -65,6 +65,7 @@ ChatGPT või Codex võib toimetaja ise valida. Võid oma soovi ka oma sõnadega 
 | Lühivorm | Mida paluda |
 | --- | --- |
 | `/human` | Toimeta teksti kergelt või koosta märkmete põhjal mustand |
+| `/human clean` | Eemalda kogemata lisatud nähtamatud märgid, jättes sõnastuse samaks |
 | `/human rewrite` | Muuda teksti ülesehitust ja sõnastust |
 | `/human review` | Anna tagasisidet ilma teksti muutmata |
 | `/human proofread` | Paranda ainult selged vead |

@@ -65,7 +65,8 @@ ChatGPT i Codex mogą wybrać wtyczkę automatycznie. Możesz też opisać włas
 | Skrót w czacie | O co prosisz |
 | --- | --- |
 | `/human` | Wprowadź drobne poprawki lub napisz szkic na podstawie notatek |
-| `/human rewrite` | Zmień strukturę tekstu |
+| `/human clean` | Usuń przypadkowo wstawione niewidoczne znaki bez zmiany brzmienia tekstu |
+| `/human rewrite` | Napisz tekst innymi słowami lub zmień jego strukturę |
 | `/human review` | Wskaż problemy bez przerabiania tekstu |
 | `/human proofread` | Popraw tylko oczywiste błędy |
 | `/human on` · `/human off` | W tym czacie korzystaj z wtyczki w pierwszej kolejności lub wstrzymaj jej używanie |

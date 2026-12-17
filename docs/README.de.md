@@ -65,7 +65,8 @@ ChatGPT und Codex können I am human automatisch auswählen. Du kannst auch in e
 | Kurzform | Was du damit sagst |
 | --- | --- |
 | `/human` | Überarbeite meinen Text behutsam oder schreibe einen Entwurf aus meinen Notizen. |
-| `/human rewrite` | Gib dem Text eine neue Struktur. |
+| `/human clean` | Entferne versehentlich eingefügte unsichtbare Zeichen, ohne den Wortlaut zu ändern. |
+| `/human rewrite` | Formuliere den Text um oder gliedere ihn neu. |
 | `/human review` | Zeig mir Schwachstellen, ohne den Text umzuschreiben. |
 | `/human proofread` | Korrigiere nur eindeutige Fehler. |
 | `/human on` · `/human off` | Nutze I am human in diesem Chat bevorzugt oder pausiere es. |

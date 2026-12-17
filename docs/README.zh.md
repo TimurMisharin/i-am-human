@@ -69,6 +69,7 @@ ChatGPT 或 Codex 可能会自动选用 I am human。你也可以直接说想怎
 | 对话简写 | 想让它做什么 |
 | --- | --- |
 | `/human` | 稍作润色，或根据笔记起草 |
+| `/human clean` | 只删除误插入的不可见字符，保留原文措辞 |
 | `/human rewrite` | 按要求调整结构、改写文字 |
 | `/human review` | 只指出问题，不改原文 |
 | `/human proofread` | 只改明显的错误 |
@@ -153,6 +154,7 @@ ChatGPT 或 Codex 可能會自動選用 I am human。你也可以直接說想怎
 | 對話簡寫 | 想讓它做什麼 |
 | --- | --- |
 | `/human` | 稍作潤飾，或根據筆記起草 |
+| `/human clean` | 只移除誤插入的不可見字元，保留原文措辭 |
 | `/human rewrite` | 依需求調整結構、改寫文字 |
 | `/human review` | 只指出問題，保留原文 |
 | `/human proofread` | 只改明顯的錯誤 |

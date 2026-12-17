@@ -75,6 +75,7 @@ $i-am-human:draft-and-edit-prose اختصر النص مع الحفاظ على ص
 | صيغة مختصرة | ما يمكنك طلبه |
 | --- | --- |
 | <span dir="ltr">`/human`</span> | تنقيح بسيط أو إعداد مسوّدة من ملاحظات |
+| <span dir="ltr">`/human clean`</span> | إزالة المحارف غير المرئية التي أُدرجت عن طريق الخطأ دون تغيير الصياغة |
 | <span dir="ltr">`/human rewrite`</span> | إعادة تنظيم النص وصياغته |
 | <span dir="ltr">`/human review`</span> | إبداء الملاحظات دون إعادة الصياغة |
 | <span dir="ltr">`/human proofread`</span> | تصحيح الأخطاء الواضحة فقط |
